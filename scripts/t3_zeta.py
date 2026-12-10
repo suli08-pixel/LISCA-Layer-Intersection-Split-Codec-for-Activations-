@@ -22,7 +22,9 @@ def wt2_text(split="train"):
     hits = [h for p in pats for h in glob.glob(p, recursive=True)]
     return "\n".join(pq.read_table(hits[0]).column("text").to_pylist())
 
-def zeta_prime_0(lam, s0=0.0, h=1e-3):
+def zeta_prime_0(lam, s0=0.0, h=None):
+    if h is None:
+        h = float(os.environ["LISCA_STAB_H"])  # withheld stabilization constant (paper App. B)
     """Numerical derivative of zeta(s)=sum lam^-s at s=0 (log in nats)."""
     def z(s):
         return float(torch.exp(-s * torch.log(lam)).sum())
