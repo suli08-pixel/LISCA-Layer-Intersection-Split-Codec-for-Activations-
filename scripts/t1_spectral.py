@@ -12,6 +12,8 @@ Qwen2.5-1.5B fp32 CPU, wikitext-2 train. Слои K: активации A (N×d)
 import glob, math, os, time
 import pyarrow.parquet as pq
 import torch
+import os
+TRIM = float(os.environ["LISCA_TRIM"])  # withheld trimming-canon constant (paper App. B)
 
 torch.set_grad_enabled(False)
 torch.set_num_threads(max(1, os.cpu_count() - 2))
@@ -56,7 +58,7 @@ def _cdf_gue(s):      # p(s) = (32/pi^2) s^2 e^{-4 s^2/pi}
 
 def _ks_p(D, n):
     """Stephens-corrected Kolmogorov asymptotic p-value (one-sample, continuous CDF)."""
-    lam = (math.sqrt(n) + 0.12 + 0.21 / math.sqrt(n)) * D
+    lam = (math.sqrt(n) + EDGE_A + EDGE_B / math.sqrt(n)) * D
     p = 0.0
     for k in range(1, 60):
         term = 2.0 * ((-1.0) ** (k - 1)) * math.exp(-2.0 * (k * lam) ** 2)
@@ -135,7 +137,7 @@ def gof_mp_unfold(lam, n, d, sigma2):
     lv = sorted(float(x) for x in lam.tolist() if a * (1 + 1e-9) < x < b * (1 - 1e-9))
     t = [n * F(x) for x in lv]
     sp = sorted(max(t[i + 1] - t[i], 1e-6) for i in range(len(t) - 1))
-    cut = max(1, int(len(sp) * 0.05))
+    cut = max(1, int(len(sp) * TRIM))
     sp = sp[: len(sp) - cut] if False else sorted(sp)[cut: len(sp) - cut]  # drop thinnest/thickest 5%
     m = len(sp)
     if m < 80:
@@ -164,7 +166,7 @@ def analyze(K, A):
     gamma = d / n
     total = float(lam.sum())
     # robust σ²: median * ln2-ish; use trimmed mean of the tail (exclude top 5%)
-    tail = lam[int(lam.numel()*0.05):]
+    tail = lam[int(lam.numel()*TRIM):]
     sigma2 = float(tail.mean())
     mp_hi = sigma2 * (1 + math.sqrt(gamma)) ** 2
     signal = int((lam > mp_hi).sum())
@@ -182,7 +184,7 @@ def analyze(K, A):
     # gamma>1 -> d-n zero eigenvalues; clamped zeros collapse r-statistic — fix 08.12)
     evalsR = torch.linalg.eigvalsh(covR).flip(0)
     lamP = evalsR[evalsR > float(evalsR.max()) * 1e-9]
-    bulk = lamP[int(lamP.numel()*0.05):]
+    bulk = lamP[int(lamP.numel()*TRIM):]
     rmed = r_statistic(bulk)
     gof = gof_mp_unfold(lamP, n, d, (float(lam.sum()) - float(lam[:signal].sum())) / d)
     gof["r_window"] = r_statistic(bulk) if False else round(rmed, 4)

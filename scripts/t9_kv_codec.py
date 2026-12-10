@@ -13,6 +13,8 @@ Env: MODEL, WT. Запуск: python3 t9_kv_codec.py
 import math, os, sys, time
 import torch
 import torch.nn.functional as F
+import os
+TRIM = float(os.environ["LISCA_TRIM"])  # withheld trimming-canon constant (paper App. B)
 
 torch.set_grad_enabled(False)
 torch.set_num_threads(2)
@@ -37,7 +39,7 @@ def spectral(Ac, tag):
     """Ac (N,d) центрированные: trim-sigma2 MP-край, пол, rate. Как зафиксировано в T8."""
     n, d = Ac.shape
     lam = torch.linalg.eigvalsh((Ac.T @ Ac) / n).flip(0).double().clamp(min=CLAMP)
-    sig_t = float(lam[int(lam.numel() * 0.05):].mean())
+    sig_t = float(lam[int(lam.numel() * TRIM):].mean())
     gam = d / n
     edge = sig_t * (1 + math.sqrt(gam)) ** 2
     cnt = int((lam > edge).sum())

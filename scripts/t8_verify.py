@@ -8,6 +8,8 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 import pyarrow.parquet as pq
+import os
+TRIM = float(os.environ["LISCA_TRIM"])  # withheld trimming-canon constant (paper App. B)
 
 torch.set_grad_enabled(False)
 torch.set_num_threads(2)
@@ -51,7 +53,7 @@ def analyze(Ac):
     D = sigma2 / 64.0
     rate = 0.5 * float(np.sum(np.log2(np.maximum(lam / D, 1.0))))
     # Диагностический вариант (протокол T1): sigma2 по trimmed mean (без верхних 5%)
-    sigma2t = float(lam[int(lam.size * 0.05):].mean())
+    sigma2t = float(lam[int(lam.size * TRIM):].mean())
     mp_hi_t = sigma2t * (1.0 + math.sqrt(gamma)) ** 2
     cnt_t = int(np.sum(lam > mp_hi_t))
     D_t = sigma2t / 64.0
