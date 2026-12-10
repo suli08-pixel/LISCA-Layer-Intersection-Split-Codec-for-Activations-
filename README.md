@@ -73,9 +73,9 @@ This program is 100% self-funded (hardware, compute, publication). If the result
 - **TON (USDT/TON, Telegram Wallet):** `GCI4THVOMX242U3P5XU5CYYKMEVX2F43UOGXVF7XPMMWHUPHV5TCISOD`
 - **USDT/TON (Telegram Wallet):** `<address pending>`
 
-GitHub Sponsors button: enabled by the author. For commercial use, licensing, or partnership (full-method disclosure under NDA), open an issue or contact the author on Telegram: [@walt](https://t.me/walt).
+GitHub Sponsors button: enabled by the author. For commercial use, licensing, or partnership (full-method disclosure under NDA), open an issue or contact the author on Telegram: [@KONSTANTIN00058](https://t.me/KONSTANTIN00058).
 
-**Author contact:** Telegram [@walt](https://t.me/walt).
+**Author contact:** Telegram [@KONSTANTIN00058](https://t.me/KONSTANTIN00058).
 
 *(Support / donation address will be added here by the author.)*
 
