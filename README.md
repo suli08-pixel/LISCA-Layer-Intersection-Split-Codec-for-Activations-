@@ -70,6 +70,7 @@ This program is 100% self-funded (hardware, compute, publication). If the result
 
 - **USDT / ETH (EVM — MetaMask; USDT best via BNB Smart Chain):** `0x26EbC751e8dac51dd47dB7cd45b261799A3E638A`
 - **Bitcoin (native SegWit, BTC network):** `bc1q2g0etjcenpkp5nxla2lp6x3d9ez4l6dgagqgf5`
+- **TON (USDT/TON, Telegram Wallet):** `GCI4THVOMX242U3P5XU5CYYKMEVX2F43UOGXVF7XPMMWHUPHV5TCISOD`
 - **USDT/TON (Telegram Wallet):** `<address pending>`
 
 GitHub Sponsors button: enabled by the author. For commercial use, licensing, or partnership (full-method disclosure under NDA), open an issue or contact the author on Telegram: [@walt](https://t.me/walt).
