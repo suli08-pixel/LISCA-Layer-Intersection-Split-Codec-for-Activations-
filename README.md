@@ -71,7 +71,9 @@ This program is 100% self-funded (hardware, compute, publication). If the result
 - **USDT (TRC-20):** `<address pending>`
 - **USDT/TON (Telegram Wallet):** `<address pending>`
 
-GitHub Sponsors button: enabled by the author. For commercial use, licensing, or partnership (full-method disclosure under NDA), open an issue or write to the author.
+GitHub Sponsors button: enabled by the author. For commercial use, licensing, or partnership (full-method disclosure under NDA), open an issue or contact the author on Telegram: [@walt](https://t.me/walt).
+
+**Author contact:** Telegram [@walt](https://t.me/walt).
 
 *(Support / donation address will be added here by the author.)*
 
