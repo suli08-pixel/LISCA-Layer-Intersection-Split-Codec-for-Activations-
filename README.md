@@ -64,6 +64,15 @@ assets/                             — figures
 
 Two constructions — the spectral floor's exact identity/constants and the allocation rule's calibration — are proprietary know-how declared by their defining, falsifiable properties (Part I, §4.3–4.4, Appendix B). Everything else — classical mathematics, protocols, all reported numbers — is public here. Requests for the full-method version: open an issue or write to the author.
 
+## Support this research
+
+This program is 100% self-funded (hardware, compute, publication). If the results saved you time or money, a donation keeps the next experiment running:
+
+- **USDT (TRC-20):** `<address pending>`
+- **USDT/TON (Telegram Wallet):** `<address pending>`
+
+GitHub Sponsors button: enabled by the author. For commercial use, licensing, or partnership (full-method disclosure under NDA), open an issue or write to the author.
+
 *(Support / donation address will be added here by the author.)*
 
 ---
