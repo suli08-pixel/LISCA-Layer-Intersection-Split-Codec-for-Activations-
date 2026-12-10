@@ -68,7 +68,7 @@ Two constructions — the spectral floor's exact identity/constants and the allo
 
 This program is 100% self-funded (hardware, compute, publication). If the results saved you time or money, a donation keeps the next experiment running:
 
-- **USDT (TRC-20):** `<address pending>`
+- **USDT / ETH (EVM — MetaMask; USDT best via BNB Smart Chain):** `0x26EbC751e8dac51dd47dB7cd45b261799A3E638A`
 - **USDT/TON (Telegram Wallet):** `<address pending>`
 
 GitHub Sponsors button: enabled by the author. For commercial use, licensing, or partnership (full-method disclosure under NDA), open an issue or contact the author on Telegram: [@walt](https://t.me/walt).
