@@ -1,0 +1,18 @@
+{
+ "data": "dsv2lite calib MLA latents",
+ "layers": 27,
+ "tokens_per_layer": 1024,
+ "baseline_int8_bits": 8.0,
+ "baseline_fp16_bits": 16.0,
+ "lossless_roundtrip_ok": true,
+ "roundtrip_thresh_2^32": true,
+ "roundtrip_threshold": "2^32",
+ "h0_ideal_bits_per_code": 7.2411,
+ "rans_global_bits_per_code": 7.1865,
+ "rans_speed_Msym_s": 0.252,
+ "rans_global_gain_vs_int8": 1.113,
+ "percol_H0_plus_table_bits_per_code": 9.9761,
+ "percol_gain_vs_int8": 0.802,
+ "zlib9_bits_per_code": 7.207,
+ "combined_vs_fp16": 2.23
+}

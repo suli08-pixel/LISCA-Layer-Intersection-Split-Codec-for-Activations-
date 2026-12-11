@@ -1,0 +1,42 @@
+{
+ "model": "dsv2lite-MLA-latent-codec",
+ "win": 512,
+ "windows": 12,
+ "cal_tokens": 1024,
+ "layers": 27,
+ "ppl_spine": 10.3935,
+ "support_tokens": 6132,
+ "modes": {
+  "spine": {
+   "bits_per_layer_tok": 0,
+   "ppl": 10.3935,
+   "dPPL_pct": 0.0
+  },
+  "identity": {
+   "bits_per_layer_tok": 0,
+   "ppl": 10.3935,
+   "dPPL_pct": -0.0
+  },
+  "naive8": {
+   "bits_per_layer_tok": 4096,
+   "ppl": 10.4003,
+   "dPPL_pct": 0.066
+  },
+  "wf4096": {
+   "bits_per_layer_tok": 3564,
+   "ppl": 10.4031,
+   "dPPL_pct": 0.093
+  },
+  "naive4": {
+   "bits_per_layer_tok": 2048,
+   "ppl": 10.529,
+   "dPPL_pct": 1.304
+  },
+  "wf2048": {
+   "bits_per_layer_tok": 2048,
+   "ppl": 10.4457,
+   "dPPL_pct": 0.502
+  }
+ },
+ "runtime_sec": 1116.1
+}

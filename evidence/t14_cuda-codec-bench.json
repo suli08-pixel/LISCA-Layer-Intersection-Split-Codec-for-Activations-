@@ -1,0 +1,224 @@
+{
+ "test": "t14-cuda-codec-poc",
+ "device": "NVIDIA GeForce RTX 3060",
+ "per_layer": [
+  {
+   "layer": 0,
+   "ms_per_tok_cpu": 0.007,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 17.9,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 1,
+   "ms_per_tok_cpu": 0.006,
+   "ms_per_tok_gpu": 0.0005,
+   "speedup": 13.5,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.5
+  },
+  {
+   "layer": 2,
+   "ms_per_tok_cpu": 0.007,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 20.0,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 3,
+   "ms_per_tok_cpu": 0.006,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 16.7,
+   "codes_bitexact": true,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 4,
+   "ms_per_tok_cpu": 0.007,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 15.6,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 5,
+   "ms_per_tok_cpu": 0.006,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 15.8,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 6,
+   "ms_per_tok_cpu": 0.01,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 26.1,
+   "codes_bitexact": true,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 7,
+   "ms_per_tok_cpu": 0.006,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 16.9,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 8,
+   "ms_per_tok_cpu": 0.01,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 26.7,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 9,
+   "ms_per_tok_cpu": 0.008,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 20.9,
+   "codes_bitexact": true,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 10,
+   "ms_per_tok_cpu": 0.006,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 15.6,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 11,
+   "ms_per_tok_cpu": 0.011,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 28.1,
+   "codes_bitexact": true,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 12,
+   "ms_per_tok_cpu": 0.009,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 23.0,
+   "codes_bitexact": true,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 13,
+   "ms_per_tok_cpu": 0.006,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 17.2,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 14,
+   "ms_per_tok_cpu": 0.01,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 28.2,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 15,
+   "ms_per_tok_cpu": 0.008,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 21.3,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 16,
+   "ms_per_tok_cpu": 0.009,
+   "ms_per_tok_gpu": 0.0003,
+   "speedup": 27.3,
+   "codes_bitexact": true,
+   "ms_1024tok_gpu": 0.3
+  },
+  {
+   "layer": 17,
+   "ms_per_tok_cpu": 0.006,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 16.8,
+   "codes_bitexact": true,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 18,
+   "ms_per_tok_cpu": 0.009,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 24.8,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 19,
+   "ms_per_tok_cpu": 0.006,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 18.2,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 20,
+   "ms_per_tok_cpu": 0.006,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 16.8,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 21,
+   "ms_per_tok_cpu": 0.007,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 18.0,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 22,
+   "ms_per_tok_cpu": 0.009,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 24.1,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 23,
+   "ms_per_tok_cpu": 0.006,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 17.3,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 24,
+   "ms_per_tok_cpu": 0.006,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 16.0,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 25,
+   "ms_per_tok_cpu": 0.008,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 21.6,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  },
+  {
+   "layer": 26,
+   "ms_per_tok_cpu": 0.006,
+   "ms_per_tok_gpu": 0.0004,
+   "speedup": 17.2,
+   "codes_bitexact": false,
+   "ms_1024tok_gpu": 0.4
+  }
+ ],
+ "speedup_med": 18.0,
+ "verdict": "GPU >=10x: PASS"
+}
