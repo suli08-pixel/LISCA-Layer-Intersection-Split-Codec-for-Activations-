@@ -10,8 +10,10 @@
   "id_only_bytes_total": 273,
   "act_fp16_bytes_one_boundary": 4096,
   "act_fp16_bytes_all_layers": 106496,
-  "ratio_vs_one_boundary": 390.1,
-  "ratio_vs_all_layers": 10142.5
+  "ratio_vs_one_boundary": 15.0,
+  "ratio_vs_all_layers": 390.1,
+  "ratio_per_layer_wire_vs_layer_act": 390.1,
+  "erratum_2026_12_12": "v1-v4 editions printed 390.1/10142.5 for these two denominators; those were per-layer-wire ratios (32768/84, 851968/84) mislabeled against whole-stack denominators. Correct: 4096/273=15.0 and 106496/273=390.1."
  },
  "routing": {
   "p_stay_top1_mean": 0.1623,
