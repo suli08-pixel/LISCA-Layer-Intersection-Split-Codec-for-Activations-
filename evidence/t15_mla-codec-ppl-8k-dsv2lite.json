@@ -1,0 +1,65 @@
+{
+ "test": "T15 MLA codec PPL-adjudication @ 8192-token window",
+ "model": "DeepSeek-V2-Lite (15.7B)",
+ "rig": "honor laptop (RTX 5060 Laptop, 32GB RAM), CPU torch 2.11",
+ "date": "2026-12-11T20:46+03:00",
+ "prereg": "commit 08e9615 (modes naive8,wf4096 @ 1x8192)",
+ "corpus": "wikitext-2-train-raw (md5 94edf74e8653d3ad7883300fbddf47cb)",
+ "spine_ppl": 7.3724,
+ "support_tokens": 8191,
+ "identity_dppl_pct": -0.0,
+ "verdicts": {
+  "spine": {
+   "bits_per_layer_tok": 0,
+   "ppl": 7.3724,
+   "dPPL_pct": 0.0
+  },
+  "identity": {
+   "bits_per_layer_tok": 0,
+   "ppl": 7.3724,
+   "dPPL_pct": -0.0
+  },
+  "naive8": {
+   "bits_per_layer_tok": 4096,
+   "ppl": 7.3733,
+   "dPPL_pct": 0.011
+  },
+  "wf4096": {
+   "bits_per_layer_tok": 3564,
+   "ppl": 7.3722,
+   "dPPL_pct": -0.003
+  }
+ },
+ "runtime_sec": 2260.4,
+ "readout": "8192-token eval window: naive8 +0.011% LIVE; water-filling spending 3564/4096 bits: -0.003% (indistinguishable from spine, marginally better). Headline: the codec is FREE at long context; the t12 spectral-ladder margin is PPL-confirmed at 8k.",
+ "thresholds": "LIVE<=2% (pre-registered 17.11.2026, unchanged)",
+ "replication": {
+  "rig": "hibrid desktop (64GB RAM, 12-thread CPU), CPU torch 2.11 — weights byte-identical from HP master",
+  "runtime_sec": 621.2,
+  "spine_ppl": 7.3724,
+  "identity_dppl_pct": -0.0,
+  "verdicts": {
+   "spine": {
+    "bits_per_layer_tok": 0,
+    "ppl": 7.3724,
+    "dPPL_pct": 0.0
+   },
+   "identity": {
+    "bits_per_layer_tok": 0,
+    "ppl": 7.3724,
+    "dPPL_pct": -0.0
+   },
+   "naive8": {
+    "bits_per_layer_tok": 4096,
+    "ppl": 7.3732,
+    "dPPL_pct": 0.01
+   },
+   "wf4096": {
+    "bits_per_layer_tok": 3564,
+    "ppl": 7.3724,
+    "dPPL_pct": -0.001
+   }
+  },
+  "agreement": "spine PPL identical to 4 decimals on both rigs (7.3724); naive8 +0.011% vs +0.010%; wf4096 -0.003% vs -0.001% — all within float-noise, same LIVE verdicts"
+ }
+}

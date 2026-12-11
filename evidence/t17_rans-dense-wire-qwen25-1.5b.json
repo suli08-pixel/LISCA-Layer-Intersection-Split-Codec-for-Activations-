@@ -1,0 +1,19 @@
+{
+ "model": "Qwen2.5-1.5B",
+ "hook_layer": 14,
+ "n_tokens": 1024,
+ "d": 1536,
+ "entropy_bits_per_sym": 4.6043,
+ "rans_bits_per_sym": 4.6542,
+ "rans_ratio_x": 1.719,
+ "zlib9_bits_per_sym": 5.1719,
+ "zlib9_ratio_x": 1.547,
+ "row_scale_bytes": 4096,
+ "step0_cov_mp_floor_s": 3.32,
+ "step0_floor_bits": 4.4,
+ "fwd_s": 74.7,
+ "h0_s": 0.01,
+ "rans_s": 4.3,
+ "zlib_s": 0.1,
+ "verdict_rule": "x1.6-2.0 pitch legit; x1.1-1.6 rewrite; <1.1 dead"
+}
