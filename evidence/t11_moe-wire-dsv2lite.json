@@ -1,0 +1,24 @@
+{
+ "model": "dsv2lite",
+ "N": 128,
+ "hidden": 2048,
+ "experts": 64,
+ "topk": 6,
+ "moe_layers": 26,
+ "wire": {
+  "id_only_bits_per_layer_tok": 84,
+  "id_only_bytes_total": 273,
+  "act_fp16_bytes_one_boundary": 4096,
+  "act_fp16_bytes_all_layers": 106496,
+  "ratio_vs_one_boundary": 390.1,
+  "ratio_vs_all_layers": 10142.5
+ },
+ "routing": {
+  "p_stay_top1_mean": 0.1623,
+  "iou_top6_mean": 0.1852,
+  "coverage_full6_mean": 0.0192,
+  "gate_mass_loss_mean": 0.555,
+  "gate_entropy_bits_mean": 3.457
+ },
+ "runtime_sec": 142.3
+}

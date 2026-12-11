@@ -3,7 +3,7 @@
 **A predictive, analytic alternative to trial-and-error compression for layer-split LLM inference.**
 
 **Author:** Konstantin Silyaev (independent researcher, Moscow). Concept, hardware, implementation, analysis.
-**Status:** private until author review · self-funded · priority fixed by the Zenodo record [24984361](https://zenodo.org/records/24984361) (v1, 08.12.2026; academic edition v3 following).
+**Status:** public showcase · self-funded · priority fixed by Zenodo records [24984361](https://zenodo.org/records/24984361) (v1, 08.12.2026; academic edition v3) and [25094044](https://zenodo.org/records/25094044) (Part I–III disclosure edition with measured MoE routing-wire numbers, 11.12.2026).
 **License:** all rights reserved pending patent/licensing decision (two proprietary constructions are declared by their properties and withheld by design).
 
 ---
@@ -25,6 +25,9 @@ Splitting one transformer across two ordinary machines (layers 0–K on one, the
 | Autoregressive split latency is dominated by **cache architecture, not the link** | tail-side KV cache: ×9.1 at prompt 64, **×69.8 at prompt 1024** (measured); a 4.5× RTT change moves throughput ≤9 % |
 | Lossless coding of the 8-bit stream is a real, unclaimed engineering reserve | measured entropy 4.30 bit/dimension vs 8 transmitted → ~×1.8 traffic removed, built by design, in progress |
 | Split beats monolith economically on consumer GPUs | 32 B: monolith 0.27 tok/s vs split-RPC 23.5 tok/s (×8.4); Qwen-27B-class hybrid split LIVE on Wi-Fi-coupled laptops |
+| **Part III — an explicit expert-ID wire makes MoE split inference nearly wire-free** | 273 bytes/token for the whole 26-layer MoE stack of DeepSeek-V2-Lite: **×390.1** vs one fp16 boundary activation, **×10,142.5** vs the full fp16 MoE activation stack (measured, `evidence/t11_moe-wire-dsv2lite.json`); route prediction cannot replace explicit IDs (exact 6-of-6 coverage 1.9 %) — and at this wire cost explicit is cheap |
+
+> **The MoE routing-wire implementation (Part III) is proprietary and available for licensing / consulting. Contact the author.**
 
 ## Project chronology (from the first spec to today)
 
@@ -37,7 +40,8 @@ Splitting one transformer across two ordinary machines (layers 0–K on one, the
 - **23–25.11** — 56 GB hybrid linear-attention 27 B model split across Windows machines over Wi-Fi: nine infrastructure incidents, all root-caused; int8 LIVE (−1.55 %), q6 dead (+11.2 %), q4 collapse (+744.8 %) — the nonlinearity of the quantization threshold documented live.
 - **25.11–08.12** — pivot from "compress activations" to a **covariance-based meta-model**: spectral diagnostics, regularized spectral bit floor, eigen-direction allocation. Part II experiment series T1–T9 (all pre-registered, commit-ordered): RMT diagnostics, zeta-regularized floor, water-filling codec vs naive, end-to-end MoE split transfer, routing-stream statistics, verification battery, KV-cache-as-channel, KV-over-protocol adjudication.
 - **08.12.2026** — Zenodo record [24984361](https://zenodo.org/records/24984361) v1 fixes priority; academic full-disclosure edition follows as v-series.
-- **Today (10.12.2026)** — context-length ladder 8 192 running now (1 024 rung measured at ×69.8 cache advantage); rANS lossless coder build started; MoE routing-predictor simulations (M0/M1) complete and being written up; KV allocation transfer check to 15.7 B pending.
+- **10.12.2026** — context-length ladder 8 192 measured (×101.8 cache advantage at 8 192 tokens, 1 024 rung ×69.8); rANS lossless coder build started; MoE routing-predictor simulations (M0/M1) complete.
+- **11.12.2026 (Part III)** — end-to-end MoE routing-wire measurement on DeepSeek-V2-Lite (26 MoE layers, 64 experts, top-6): explicit expert-ID protocol costs 84 bit/layer/token = **273 bytes/token** for the whole stack — **×390.1** vs a single fp16 boundary activation and **×10,142.5** vs the full fp16 MoE activation stack; the negative predictor result (6-of-6 route coverage 1.9 %) is disclosed: the protocol must send IDs explicitly, which is affordable at this byte cost. Ratios are model-geometry-dependent and measured on dsv2lite only. Prior-art date fixed by Zenodo [25094044](https://zenodo.org/records/25094044).
 
 ## Methodology — why the numbers can be trusted
 
@@ -56,13 +60,13 @@ paper/part2-v1.1-draft-2026-12-08.md — Part II draft: spectral/RMT diagnostics
 paper/prereg-registry-2026-12-08.md — pre-registration registry with timestamps
 ru/FULL-REPORT-2026-11-25.md        — full internal campaign report (RU), 17–25.11, every verdict, every incident
 scripts/                            — experiment scripts T1–T9 (runnable; secrets withheld)
-evidence/                           — machine-readable run results (JSON)
+evidence/                           — machine-readable run results (JSON), incl. t11 MoE routing wire
 assets/                             — figures
 ```
 
 ## Disclosure boundary
 
-Two constructions — the spectral floor's exact identity/constants and the allocation rule's calibration — are proprietary know-how declared by their defining, falsifiable properties (Part I, §4.3–4.4, Appendix B). Everything else — classical mathematics, protocols, all reported numbers — is public here. Requests for the full-method version: open an issue or write to the author.
+Three constructions are proprietary know-how declared by their defining, falsifiable properties (Part I, §4.3–4.4, Appendix B): the spectral floor's exact identity/constants, the allocation rule's calibration, and the **MoE expert-ID wire protocol implementation (Part III)**. Everything else — classical mathematics, protocols, all reported numbers — is public here. Requests for the full-method version or the MoE-wire implementation: open an issue or write to the author.
 
 ## Support this research
 
@@ -83,4 +87,4 @@ GitHub Sponsors button: enabled by the author. For commercial use, licensing, or
 
 ## Кратко по-русски
 
-Домашний кластер из четырёх обычных машин, модели 1.5B–32B, 24 дня экспериментов. Доказано: разрез модели по слоям через сеть не портит качество (fp16/int8), наивный 8-битный квант границы — победитель по байтам, любой обучаемый предиктор проигрывает при равном бюджете (опровергнуто трижды), а теперь и объяснимо почему (спектральная статистика остатка). Построен предиктивный контур: один калибровочный прогон → аналитический нижний уровень битов канала → вердикт, какой кодек может работать, — с подтверждением против независимого инструмента из теории случайных матриц (~10%). KV-кэш как канал связи: адаптивное распределение бит впервые обыграло наивный квант при равных байтах — там, где теория и предсказывала. Главный вывод для практики: задержка сплита — это архитектура кэша (×9…×70), а не сеть (≤9%). Приоритет зафиксирован депозитом на Zenodo.
+Домашний кластер из четырёх обычных машин, модели 1.5B–32B, 24 дня экспериментов. Доказано: разрез модели по слоям через сеть не портит качество (fp16/int8), наивный 8-битный квант границы — победитель по байтам, любой обучаемый предиктор проигрывает при равном бюджете (опровергнуто трижды), а теперь и объяснимо почему (спектральная статистика остатка). Построен предиктивный контур: один калибровочный прогон → аналитический нижний уровень битов канала → вердикт, какой кодек может работать, — с подтверждением против независимого инструмента из теории случайных матриц (~10%). KV-кэш как канал связи: адаптивное распределение бит впервые обыграло наивный квант при равных байтах — там, где теория и предсказывала. Главный вывод для практики: задержка сплита — это архитектура кэша (×9…×70), а не сеть (≤9%). Part III (11.12.2026): явный провод экспертных ID для MoE-сплита — 273 байта/токен на весь 26-слойный MoE-стек DeepSeek-V2-Lite, ×390 против одной fp16-активации границы и ×10 142 против всего fp16-стека; предсказать маршруты нельзя (покрытие 1.9%), но при такой цене провода это и не нужно. Реализация провода экспертных ID проприетарна — лицензирование по запросу. Приоритет зафиксирован депозитами на Zenodo.
