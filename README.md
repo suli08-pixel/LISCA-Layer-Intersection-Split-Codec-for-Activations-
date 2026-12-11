@@ -3,7 +3,7 @@
 **A predictive, analytic alternative to trial-and-error compression for layer-split LLM inference.**
 
 **Author:** Konstantin Silyaev (independent researcher, Moscow). Concept, hardware, implementation, analysis.
-**Status:** public showcase · self-funded · priority fixed by Zenodo records [24984361](https://zenodo.org/records/24984361) (v1, 08.12.2026; academic edition v3) and [25094044](https://zenodo.org/records/25094044) (Part I–III disclosure edition with measured MoE routing-wire numbers, 11.12.2026).
+**Status:** public showcase · self-funded · priority fixed by Zenodo records [24984361](https://zenodo.org/records/24984361) (v1, 08.12.2026; academic edition v3), [25094044](https://zenodo.org/records/25094044) (Part I–III disclosure edition with measured MoE routing-wire numbers, 11.12.2026) and [25100270](https://zenodo.org/records/25100270) (DOI 10.5281/zenodo.25100270, v4 night block: T13 PPL adjudication, T14 CUDA bench, T15 8k cross-rig replication, T16/T17 rANS measurements, 12.12.2026).
 **License:** all rights reserved pending patent/licensing decision (two proprietary constructions are declared by their properties and withheld by design).
 
 ---
