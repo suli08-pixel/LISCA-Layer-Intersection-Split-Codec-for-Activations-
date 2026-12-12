@@ -17,6 +17,7 @@ import torch
 from .entropy import encode_frame, decode_frame
 from .predictor import route_stats
 from .transport import LoopbackTransport, TcpTransport
+from .base import get_backend
 from .wire import IdWire
 
 
@@ -27,11 +28,13 @@ def _load_capture(path: str):
     return ids, w, d["meta"]
 
 
-def roundtrip(capture: str, tcp: str | None = None, entropy: bool = True) -> int:
+def roundtrip(capture: str, tcp: str | None = None, entropy: bool = True, backend: str = "idwire_numpy") -> int:
     ids, w, meta = _load_capture(capture)
     L, N, k = ids.shape
     experts = int(meta["experts"])
-    wire = IdWire(experts=experts, topk=k)
+    if backend != "idwire_numpy":
+        from . import cuda_backend  # noqa: F401 — регистрирует idwire_cuda
+    wire = get_backend(backend, experts=experts, topk=k)
 
     t0 = time.time()
     payload = wire.encode(ids, w)
@@ -94,6 +97,7 @@ def main() -> int:
     rt.add_argument("--capture", required=True)
     rt.add_argument("--tcp", default=None, help="host:port, режим головы")
     rt.add_argument("--no-entropy", action="store_true")
+    rt.add_argument("--backend", default="idwire_numpy", help="idwire_numpy | idwire_cuda")
     st = sub.add_parser("stats", help="только метрики маршрутизации")
     st.add_argument("--capture", required=True)
     a = ap.parse_args()
@@ -101,7 +105,7 @@ def main() -> int:
         ids, _, _ = _load_capture(a.capture)
         print(json.dumps(route_stats(ids), ensure_ascii=False, indent=1))
         return 0
-    return roundtrip(a.capture, a.tcp, entropy=not a.no_entropy)
+    return roundtrip(a.capture, a.tcp, entropy=not a.no_entropy, backend=a.backend)
 
 
 if __name__ == "__main__":
