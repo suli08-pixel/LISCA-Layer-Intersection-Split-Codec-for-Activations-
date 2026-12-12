@@ -52,6 +52,11 @@ streamed under a 14 GB memory cap. Codec + wire + transport + decoder, run as on
 Wire budget is deterministic (no per-token entropy-coder state dependency for decode order), which is
 what a split-inference boundary needs; the entropy pass is an optional container layer.
 
+**GPU kernels (T24, 12.12.2026).** Two Triton kernels per direction (field↔bitstream, bitstream↔bytes,
+no atomics) reproduce the reference wire byte-for-byte on synthetic and live-capture inputs and encode
+at **37.5 M tokens/s (10.2 GB of wire per second)** on an RTX 5060 Laptop at 26×16384 — 1.63× the
+torch-vectorized skeleton. Correctness is gated by a pre-GPU self-test against the numpy reference.
+
 ## 4. Honest comparison: KIVI + fp16 residual window (T21, pre-registered)
 
 **Setup.** Third-party harness (the T18 script, byte-identical accounting) on the same site:
