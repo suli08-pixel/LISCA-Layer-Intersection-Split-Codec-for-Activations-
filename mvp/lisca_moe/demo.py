@@ -36,6 +36,8 @@ def roundtrip(capture: str, tcp: str | None = None, entropy: bool = True, backen
         from . import cuda_backend  # noqa: F401 — регистрирует idwire_cuda
     elif backend == "idwire_triton":
         from . import triton_backend  # noqa: F401 — регистрирует idwire_triton
+    elif backend == "idwire_cudac":
+        from . import cuda_native  # noqa: F401 — регистрирует idwire_cudac
     wire = get_backend(backend, experts=experts, topk=k)
 
     t0 = time.time()

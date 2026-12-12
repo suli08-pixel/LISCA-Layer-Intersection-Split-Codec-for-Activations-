@@ -55,7 +55,10 @@ what a split-inference boundary needs; the entropy pass is an optional container
 **GPU kernels (T24, 12.12.2026).** Two Triton kernels per direction (field↔bitstream, bitstream↔bytes,
 no atomics) reproduce the reference wire byte-for-byte on synthetic and live-capture inputs and encode
 at **37.5 M tokens/s (10.2 GB of wire per second)** on an RTX 5060 Laptop at 26×16384 — 1.63× the
-torch-vectorized skeleton. Correctness is gated by a pre-GPU self-test against the numpy reference.
+torch-vectorized skeleton. A native CUDA C++ variant (`wire_kernel.cu`, nvcc-compiled, driver-API
+launch, PTX JIT — no host toolchain needed on the target) reproduces the wire byte-for-byte at
+31–32 M tokens/s; the Triton formulation stays ~5–20% ahead at these sizes and remains primary, with
+the CUDA kernel kept in the tree as the second reference path (T25). Correctness is gated by a pre-GPU self-test against the numpy reference.
 
 ## 4. Honest comparison: KIVI + fp16 residual window (T21, pre-registered)
 
