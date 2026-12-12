@@ -32,8 +32,10 @@ def roundtrip(capture: str, tcp: str | None = None, entropy: bool = True, backen
     ids, w, meta = _load_capture(capture)
     L, N, k = ids.shape
     experts = int(meta["experts"])
-    if backend != "idwire_numpy":
+    if backend == "idwire_cuda":
         from . import cuda_backend  # noqa: F401 — регистрирует idwire_cuda
+    elif backend == "idwire_triton":
+        from . import triton_backend  # noqa: F401 — регистрирует idwire_triton
     wire = get_backend(backend, experts=experts, topk=k)
 
     t0 = time.time()
@@ -97,7 +99,7 @@ def main() -> int:
     rt.add_argument("--capture", required=True)
     rt.add_argument("--tcp", default=None, help="host:port, режим головы")
     rt.add_argument("--no-entropy", action="store_true")
-    rt.add_argument("--backend", default="idwire_numpy", help="idwire_numpy | idwire_cuda")
+    rt.add_argument("--backend", default="idwire_numpy", help="idwire_numpy | idwire_cuda | idwire_triton")
     st = sub.add_parser("stats", help="только метрики маршрутизации")
     st.add_argument("--capture", required=True)
     a = ap.parse_args()
