@@ -1,0 +1,22 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1211 23:06:35.627000 5352 C:\Users\Константин\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   7%|6         | 23/338 [00:00<00:01, 196.58it/s]Loading weights:  13%|#2        | 43/338 [00:00<00:01, 192.12it/s]Loading weights:  19%|#8        | 63/338 [00:00<00:01, 172.44it/s]Loading weights:  24%|##3       | 81/338 [00:00<00:01, 168.00it/s]Loading weights:  29%|##9       | 99/338 [00:00<00:01, 169.70it/s]Loading weights:  35%|###5      | 119/338 [00:00<00:01, 175.91it/s]Loading weights:  41%|####      | 137/338 [00:00<00:01, 175.02it/s]Loading weights:  46%|####5     | 155/338 [00:00<00:01, 172.87it/s]Loading weights:  51%|#####1    | 173/338 [00:00<00:00, 171.62it/s]Loading weights:  57%|#####6    | 191/338 [00:01<00:00, 171.03it/s]Loading weights:  62%|######1   | 209/338 [00:01<00:00, 171.15it/s]Loading weights:  67%|######7   | 227/338 [00:01<00:00, 168.81it/s]Loading weights:  72%|#######2  | 244/338 [00:01<00:00, 167.71it/s]Loading weights:  78%|#######7  | 263/338 [00:01<00:00, 170.22it/s]Loading weights:  83%|########3 | 281/338 [00:01<00:00, 169.62it/s]Loading weights:  89%|########8 | 300/338 [00:01<00:00, 170.57it/s]Loading weights:  94%|#########4| 318/338 [00:01<00:00, 168.92it/s]Loading weights: 100%|##########| 338/338 [00:01<00:00, 175.25it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (2518423 > 131072). Running this sequence through the model will result in indexing errors
+baseline PPL 13.9391 | identity-hook PPL 13.9391 (must match)
+       codec bits eff_bits       PPL    dPPL%
+   naive_tok    2    2.125 31130.5485 +223233.086   (3s)
+        kivi    2    3.000   18.1748  +30.387   (4s)
+ pca_uniform    2    2.000   49.2100 +253.037   (7s)
+      pca_wf    2    2.000   23.1020  +65.735   (7s)
+   naive_tok    3    3.125 8113.5405 +58107.199   (3s)
+        kivi    3    4.000   14.3093   +2.656   (4s)
+ pca_uniform    3    3.000   17.9956  +29.102   (7s)
+      pca_wf    3    3.000   15.8020  +13.364   (7s)
+   naive_tok    4    4.125 13234.2125 +94843.317   (3s)
+        kivi    4    5.000   14.1063   +1.200   (4s)
+ pca_uniform    4    4.000   15.2257   +9.231   (7s)
+      pca_wf    4    4.000   14.7272   +5.654   (7s)
+   naive_tok    6    6.125 10083.2704 +72238.202   (3s)
+        kivi    6    7.000   13.9189   -0.145   (4s)
+ pca_uniform    6    6.000   14.2507   +2.236   (7s)
+      pca_wf    6    6.000   14.1506   +1.517   (7s)
