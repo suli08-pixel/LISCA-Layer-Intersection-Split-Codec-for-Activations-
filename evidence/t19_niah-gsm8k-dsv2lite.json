@@ -1,0 +1,1016 @@
+{
+ "spine": {
+  "niah": [
+   {
+    "depth": 10,
+    "num": "23716",
+    "nll": 1.634482502937317,
+    "toks": 6,
+    "nll_per_tok": 0.2724137504895528
+   },
+   {
+    "depth": 10,
+    "num": "98928",
+    "nll": 1.6812885999679565,
+    "toks": 6,
+    "nll_per_tok": 0.2802147666613261
+   },
+   {
+    "depth": 30,
+    "num": "98572",
+    "nll": 0.5162443518638611,
+    "toks": 6,
+    "nll_per_tok": 0.08604072531064351
+   },
+   {
+    "depth": 30,
+    "num": "10262",
+    "nll": 0.7878019213676453,
+    "toks": 6,
+    "nll_per_tok": 0.1313003202279409
+   },
+   {
+    "depth": 50,
+    "num": "10760",
+    "nll": 0.8210534453392029,
+    "toks": 6,
+    "nll_per_tok": 0.13684224088986716
+   },
+   {
+    "depth": 50,
+    "num": "37889",
+    "nll": 0.8083088994026184,
+    "toks": 6,
+    "nll_per_tok": 0.1347181499004364
+   },
+   {
+    "depth": 70,
+    "num": "15534",
+    "nll": 0.6239998936653137,
+    "toks": 6,
+    "nll_per_tok": 0.10399998227755229
+   },
+   {
+    "depth": 70,
+    "num": "69356",
+    "nll": 0.8939312100410461,
+    "toks": 6,
+    "nll_per_tok": 0.14898853500684103
+   },
+   {
+    "depth": 90,
+    "num": "77896",
+    "nll": 1.6032291650772095,
+    "toks": 6,
+    "nll_per_tok": 0.2672048608462016
+   },
+   {
+    "depth": 90,
+    "num": "18998",
+    "nll": 0.9626392722129822,
+    "toks": 6,
+    "nll_per_tok": 0.1604398787021637
+   }
+  ],
+  "niah_noneedle": [
+   {
+    "depth": 10,
+    "num": "23716",
+    "nll": 14.346723556518555,
+    "toks": 6,
+    "nll_per_tok": 2.3911205927530923
+   },
+   {
+    "depth": 10,
+    "num": "98928",
+    "nll": 15.299609184265137,
+    "toks": 6,
+    "nll_per_tok": 2.5499348640441895
+   },
+   {
+    "depth": 30,
+    "num": "98572",
+    "nll": 15.219507217407227,
+    "toks": 6,
+    "nll_per_tok": 2.5365845362345376
+   },
+   {
+    "depth": 30,
+    "num": "10262",
+    "nll": 12.72265338897705,
+    "toks": 6,
+    "nll_per_tok": 2.1204422314961753
+   },
+   {
+    "depth": 50,
+    "num": "10760",
+    "nll": 12.81710433959961,
+    "toks": 6,
+    "nll_per_tok": 2.136184056599935
+   }
+  ],
+  "gsm8k": [
+   {
+    "q": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts",
+    "gold": "70000",
+    "nll": 0.6584044694900513,
+    "nll_per_tok": 0.10973407824834187,
+    "wrong_nll": 22.31684684753418,
+    "margin_nats": 21.65844237804413
+   },
+   {
+    "q": "James decides to run 3 sprints 3 times a week.  He runs 60 meters each sprint.  ",
+    "gold": "540",
+    "nll": 0.03641626983880997,
+    "nll_per_tok": 0.009104067459702492,
+    "wrong_nll": 20.429141998291016,
+    "margin_nats": 20.392725728452206
+   },
+   {
+    "q": "Every day, Wendi feeds each of her chickens three cups of mixed chicken feed, co",
+    "gold": "20",
+    "nll": 0.02162143960595131,
+    "nll_per_tok": 0.007207146535317103,
+    "wrong_nll": 12.630651473999023,
+    "margin_nats": 12.609030034393072
+   },
+   {
+    "q": "Kylar went to the store to buy glasses for his new apartment. One glass costs $5",
+    "gold": "64",
+    "nll": 0.052534934133291245,
+    "nll_per_tok": 0.01751164471109708,
+    "wrong_nll": 11.302706718444824,
+    "margin_nats": 11.250171784311533
+   },
+   {
+    "q": "Toulouse has twice as many sheep as Charleston. Charleston has 4 times as many s",
+    "gold": "260",
+    "nll": 0.0411318764090538,
+    "nll_per_tok": 0.01028296910226345,
+    "wrong_nll": 17.298423767089844,
+    "margin_nats": 17.25729189068079
+   },
+   {
+    "q": "Carla is downloading a 200 GB file. Normally she can download 2 GB/minute, but 4",
+    "gold": "160",
+    "nll": 0.05731356889009476,
+    "nll_per_tok": 0.01432839222252369,
+    "wrong_nll": 10.239080429077148,
+    "margin_nats": 10.181766860187054
+   },
+   {
+    "q": "John drives for 3 hours at a speed of 60 mph and then turns around because he re",
+    "gold": "45",
+    "nll": 0.04363134503364563,
+    "nll_per_tok": 0.014543781677881876,
+    "wrong_nll": 11.36488151550293,
+    "margin_nats": 11.321250170469284
+   },
+   {
+    "q": "Eliza's rate per hour for the first 40 hours she works each week is $10. She als",
+    "gold": "460",
+    "nll": 0.05604947730898857,
+    "nll_per_tok": 0.014012369327247143,
+    "wrong_nll": 15.443115234375,
+    "margin_nats": 15.387065757066011
+   },
+   {
+    "q": "A new program had 60 downloads in the first month. The number of downloads in th",
+    "gold": "366",
+    "nll": 0.049107667058706284,
+    "nll_per_tok": 0.012276916764676571,
+    "wrong_nll": 15.387103080749512,
+    "margin_nats": 15.337995413690805
+   },
+   {
+    "q": "Toula went to the bakery and bought various types of pastries. She bought 3 doze",
+    "gold": "694",
+    "nll": 0.05794043838977814,
+    "nll_per_tok": 0.014485109597444534,
+    "wrong_nll": 16.870952606201172,
+    "margin_nats": 16.813012167811394
+   },
+   {
+    "q": "Carlos is planting a lemon tree. The tree will cost $90 to plant. Each year it w",
+    "gold": "13",
+    "nll": 0.07906681299209595,
+    "nll_per_tok": 0.02635560433069865,
+    "wrong_nll": 7.047679901123047,
+    "margin_nats": 6.968613088130951
+   },
+   {
+    "q": "Melanie is a door-to-door saleswoman. She sold a third of her vacuum cleaners at",
+    "gold": "18",
+    "nll": 0.052981164306402206,
+    "nll_per_tok": 0.017660388102134068,
+    "wrong_nll": 13.256057739257812,
+    "margin_nats": 13.20307657495141
+   },
+   {
+    "q": "In a dance class of 20 students, 20% enrolled in contemporary dance, 25% of the ",
+    "gold": "60",
+    "nll": 0.05935294181108475,
+    "nll_per_tok": 0.019784313937028248,
+    "wrong_nll": 9.279577255249023,
+    "margin_nats": 9.220224313437939
+   },
+   {
+    "q": "A merchant wants to make a choice of purchase between 2 purchase plans: jewelry ",
+    "gold": "125",
+    "nll": 0.06333651393651962,
+    "nll_per_tok": 0.015834128484129906,
+    "wrong_nll": 15.538546562194824,
+    "margin_nats": 15.475210048258305
+   },
+   {
+    "q": "Two trains leave San Rafael at the same time. They begin traveling westward, bot",
+    "gold": "230",
+    "nll": 0.06440205872058868,
+    "nll_per_tok": 0.01610051468014717,
+    "wrong_nll": 17.390052795410156,
+    "margin_nats": 17.325650736689568
+   },
+   {
+    "q": "Jill gets paid $20 per hour to teach and $30 to be a cheerleading coach. If she ",
+    "gold": "57500",
+    "nll": 0.5882954597473145,
+    "nll_per_tok": 0.09804924329121907,
+    "wrong_nll": 20.705968856811523,
+    "margin_nats": 20.11767339706421
+   },
+   {
+    "q": "Claire makes a 3 egg omelet every morning for breakfast.  How many dozens of egg",
+    "gold": "7",
+    "nll": 0.053552575409412384,
+    "nll_per_tok": 0.026776287704706192,
+    "wrong_nll": 5.473605155944824,
+    "margin_nats": 5.420052580535412
+   },
+   {
+    "q": "Marissa is hiking a 12-mile trail. She took 1 hour to walk the first 4 miles, th",
+    "gold": "6",
+    "nll": 0.04877801984548569,
+    "nll_per_tok": 0.024389009922742844,
+    "wrong_nll": 7.567696571350098,
+    "margin_nats": 7.518918551504612
+   },
+   {
+    "q": "I have 10 liters of orange drink that are two-thirds water and I wish to add it ",
+    "gold": "15",
+    "nll": 0.030183209106326103,
+    "nll_per_tok": 0.010061069702108702,
+    "wrong_nll": 9.154287338256836,
+    "margin_nats": 9.12410412915051
+   },
+   {
+    "q": "Raymond and Samantha are cousins. Raymond was born 6 years before Samantha. Raym",
+    "gold": "14",
+    "nll": 0.0270643699914217,
+    "nll_per_tok": 0.009021456663807234,
+    "wrong_nll": 8.301756858825684,
+    "margin_nats": 8.274692488834262
+   },
+   {
+    "q": "Billy sells DVDs. He has 8 customers on Tuesday. His first 3 customers buy one D",
+    "gold": "7",
+    "nll": 0.0289246067404747,
+    "nll_per_tok": 0.01446230337023735,
+    "wrong_nll": 6.490383625030518,
+    "margin_nats": 6.461459018290043
+   },
+   {
+    "q": "A candle melts by 2 centimeters every hour that it burns. How many centimeters s",
+    "gold": "8",
+    "nll": 0.03076779842376709,
+    "nll_per_tok": 0.015383899211883545,
+    "wrong_nll": 8.034157752990723,
+    "margin_nats": 8.003389954566956
+   },
+   {
+    "q": "Kyle bought last year's best-selling book for $19.50. This is with a 25% discoun",
+    "gold": "26",
+    "nll": 0.10048782080411911,
+    "nll_per_tok": 0.0334959402680397,
+    "wrong_nll": 10.106300354003906,
+    "margin_nats": 10.005812533199787
+   },
+   {
+    "q": "Marie ordered one chicken meal that costs $12, 5 packs of milk that costs $3 eac",
+    "gold": "2",
+    "nll": 0.0899859145283699,
+    "nll_per_tok": 0.04499295726418495,
+    "wrong_nll": 8.493192672729492,
+    "margin_nats": 8.403206758201122
+   },
+   {
+    "q": "Mishka bought 3 pairs of shorts, 3 pairs of pants, and 3 pairs of shoes. One pai",
+    "gold": "243",
+    "nll": 0.031507350504398346,
+    "nll_per_tok": 0.007876837626099586,
+    "wrong_nll": 16.92997169494629,
+    "margin_nats": 16.89846434444189
+   },
+   {
+    "q": "Cynthia eats one serving of ice cream every night.  She buys cartons of ice crea",
+    "gold": "16",
+    "nll": 0.06552581489086151,
+    "nll_per_tok": 0.021841938296953838,
+    "wrong_nll": 10.251604080200195,
+    "margin_nats": 10.186078265309334
+   },
+   {
+    "q": "Henry made two stops during his 60-mile bike trip. He first stopped after 20 mil",
+    "gold": "25",
+    "nll": 0.06594478338956833,
+    "nll_per_tok": 0.021981594463189442,
+    "wrong_nll": 14.361376762390137,
+    "margin_nats": 14.295431979000568
+   },
+   {
+    "q": "Gloria is shoe shopping when she comes across a pair of boots that fit her shoe ",
+    "gold": "104",
+    "nll": 0.043572068214416504,
+    "nll_per_tok": 0.010893017053604126,
+    "wrong_nll": 17.971649169921875,
+    "margin_nats": 17.92807710170746
+   },
+   {
+    "q": "Darrell and Allen's ages are in the ratio of 7:11. If their total age now is 162",
+    "gold": "109",
+    "nll": 0.06111986190080643,
+    "nll_per_tok": 0.015279965475201607,
+    "wrong_nll": 16.25439453125,
+    "margin_nats": 16.193274669349194
+   },
+   {
+    "q": "Gunter is trying to count the jelly beans in a jar. He asks his friends how many",
+    "gold": "80",
+    "nll": 0.04323326423764229,
+    "nll_per_tok": 0.014411088079214096,
+    "wrong_nll": 9.663936614990234,
+    "margin_nats": 9.620703350752592
+   },
+   {
+    "q": "John takes care of 10 dogs.  Each dog takes .5 hours a day to walk and take care",
+    "gold": "35",
+    "nll": 0.035401299595832825,
+    "nll_per_tok": 0.011800433198610941,
+    "wrong_nll": 12.105337142944336,
+    "margin_nats": 12.069935843348503
+   },
+   {
+    "q": "Gretchen has 110 coins. There are 30 more gold coins than silver coins. How many",
+    "gold": "70",
+    "nll": 0.05522637069225311,
+    "nll_per_tok": 0.018408790230751038,
+    "wrong_nll": 3.4854958057403564,
+    "margin_nats": 3.4302694350481033
+   },
+   {
+    "q": "Siobhan has 2 fewer jewels than Aaron. Aaron has 5 more jewels than half of Raym",
+    "gold": "23",
+    "nll": 0.07756869494915009,
+    "nll_per_tok": 0.025856231649716694,
+    "wrong_nll": 11.456497192382812,
+    "margin_nats": 11.378928497433662
+   },
+   {
+    "q": "Mike plays ping pong for 40 minutes.  In the first 20 minutes, he scores 4 point",
+    "gold": "9",
+    "nll": 0.04717141389846802,
+    "nll_per_tok": 0.02358570694923401,
+    "wrong_nll": 7.121986389160156,
+    "margin_nats": 7.074814975261688
+   },
+   {
+    "q": "Terry eats 2 yogurts a day.  They are currently on sale at 4 yogurts for $5.00. ",
+    "gold": "75",
+    "nll": 0.11842335760593414,
+    "nll_per_tok": 0.03947445253531138,
+    "wrong_nll": 12.208742141723633,
+    "margin_nats": 12.090318784117699
+   },
+   {
+    "q": "John plans to sell all his toys and use the money to buy video games. He has 13 ",
+    "gold": "2",
+    "nll": 0.07808980345726013,
+    "nll_per_tok": 0.039044901728630066,
+    "wrong_nll": 7.72713041305542,
+    "margin_nats": 7.64904060959816
+   },
+   {
+    "q": "John runs 60 miles a week. He runs 3 days a week.  He runs 3 hours the first day",
+    "gold": "10",
+    "nll": 0.04140147194266319,
+    "nll_per_tok": 0.013800490647554398,
+    "wrong_nll": 13.50704574584961,
+    "margin_nats": 13.465644273906946
+   },
+   {
+    "q": "Dana can run at a rate of speed four times faster than she can walk, but she can",
+    "gold": "18",
+    "nll": 0.03007172979414463,
+    "nll_per_tok": 0.010023909931381544,
+    "wrong_nll": 12.114678382873535,
+    "margin_nats": 12.08460665307939
+   },
+   {
+    "q": "Brandon's iPhone is four times as old as Ben's iPhone. Ben's iPhone is two times",
+    "gold": "8",
+    "nll": 0.030269723385572433,
+    "nll_per_tok": 0.015134861692786217,
+    "wrong_nll": 10.435308456420898,
+    "margin_nats": 10.405038733035326
+   },
+   {
+    "q": "The great dragon, Perg, sat high atop mount Farbo, breathing fire upon anything ",
+    "gold": "200",
+    "nll": 0.04088738560676575,
+    "nll_per_tok": 0.010221846401691437,
+    "wrong_nll": 13.877409934997559,
+    "margin_nats": 13.836522549390793
+   },
+   {
+    "q": "Grandma Jones baked 5 apple pies for the fireman's luncheon.  She cut each pie i",
+    "gold": "26",
+    "nll": 0.03501815348863602,
+    "nll_per_tok": 0.01167271782954534,
+    "wrong_nll": 11.230169296264648,
+    "margin_nats": 11.195151142776012
+   },
+   {
+    "q": "According to its nutritional info, a bag of chips has 250 calories per serving. ",
+    "gold": "48",
+    "nll": 0.06152653694152832,
+    "nll_per_tok": 0.020508845647176106,
+    "wrong_nll": 9.852631568908691,
+    "margin_nats": 9.791105031967163
+   },
+   {
+    "q": "Charlie wants to sell beeswax candles.  For every pound of beeswax, he can make ",
+    "gold": "20",
+    "nll": 0.048748135566711426,
+    "nll_per_tok": 0.01624937852223714,
+    "wrong_nll": 14.226573944091797,
+    "margin_nats": 14.177825808525085
+   },
+   {
+    "q": "Meredith is a freelance blogger who writes about health topics and submits to cl",
+    "gold": "104",
+    "nll": 0.04749245196580887,
+    "nll_per_tok": 0.011873112991452217,
+    "wrong_nll": 18.27533721923828,
+    "margin_nats": 18.227844767272472
+   },
+   {
+    "q": "Candice put 80 post-it notes in her purse before she headed out to her job at th",
+    "gold": "163",
+    "nll": 0.03239573538303375,
+    "nll_per_tok": 0.008098933845758438,
+    "wrong_nll": 11.921379089355469,
+    "margin_nats": 11.888983353972435
+   },
+   {
+    "q": "John buys twice as many red ties as blue ties.  The red ties cost 50% more than ",
+    "gold": "800",
+    "nll": 0.08243568986654282,
+    "nll_per_tok": 0.020608922466635704,
+    "wrong_nll": 17.929424285888672,
+    "margin_nats": 17.84698859602213
+   },
+   {
+    "q": "Tracy used a piece of wire 4 feet long to support tomato plants in the garden. T",
+    "gold": "8",
+    "nll": 0.02669864520430565,
+    "nll_per_tok": 0.013349322602152824,
+    "wrong_nll": 9.22595500946045,
+    "margin_nats": 9.199256364256144
+   },
+   {
+    "q": "Richard lives in an apartment building with 15 floors. Each floor contains 8 uni",
+    "gold": "30",
+    "nll": 0.03145201876759529,
+    "nll_per_tok": 0.010484006255865097,
+    "wrong_nll": 10.376133918762207,
+    "margin_nats": 10.344681899994612
+   }
+  ]
+ },
+ "wf4096": {
+  "niah": [
+   {
+    "depth": 10,
+    "num": "23716",
+    "nll": 1.6662307977676392,
+    "toks": 6,
+    "nll_per_tok": 0.2777051329612732
+   },
+   {
+    "depth": 10,
+    "num": "98928",
+    "nll": 1.788989782333374,
+    "toks": 6,
+    "nll_per_tok": 0.298164963722229
+   },
+   {
+    "depth": 30,
+    "num": "98572",
+    "nll": 0.5371728539466858,
+    "toks": 6,
+    "nll_per_tok": 0.0895288089911143
+   },
+   {
+    "depth": 30,
+    "num": "10262",
+    "nll": 0.7791441679000854,
+    "toks": 6,
+    "nll_per_tok": 0.1298573613166809
+   },
+   {
+    "depth": 50,
+    "num": "10760",
+    "nll": 0.9285645484924316,
+    "toks": 6,
+    "nll_per_tok": 0.15476075808207193
+   },
+   {
+    "depth": 50,
+    "num": "37889",
+    "nll": 0.9861070513725281,
+    "toks": 6,
+    "nll_per_tok": 0.16435117522875467
+   },
+   {
+    "depth": 70,
+    "num": "15534",
+    "nll": 0.6242117881774902,
+    "toks": 6,
+    "nll_per_tok": 0.10403529802958171
+   },
+   {
+    "depth": 70,
+    "num": "69356",
+    "nll": 0.9785186648368835,
+    "toks": 6,
+    "nll_per_tok": 0.1630864441394806
+   },
+   {
+    "depth": 90,
+    "num": "77896",
+    "nll": 1.6465916633605957,
+    "toks": 6,
+    "nll_per_tok": 0.2744319438934326
+   },
+   {
+    "depth": 90,
+    "num": "18998",
+    "nll": 0.9792611598968506,
+    "toks": 6,
+    "nll_per_tok": 0.16321019331614176
+   }
+  ],
+  "niah_noneedle": [
+   {
+    "depth": 10,
+    "num": "23716",
+    "nll": 14.323835372924805,
+    "toks": 6,
+    "nll_per_tok": 2.3873058954874673
+   },
+   {
+    "depth": 10,
+    "num": "98928",
+    "nll": 15.261246681213379,
+    "toks": 6,
+    "nll_per_tok": 2.543541113535563
+   },
+   {
+    "depth": 30,
+    "num": "98572",
+    "nll": 15.17409610748291,
+    "toks": 6,
+    "nll_per_tok": 2.5290160179138184
+   },
+   {
+    "depth": 30,
+    "num": "10262",
+    "nll": 12.724569320678711,
+    "toks": 6,
+    "nll_per_tok": 2.1207615534464517
+   },
+   {
+    "depth": 50,
+    "num": "10760",
+    "nll": 12.81020736694336,
+    "toks": 6,
+    "nll_per_tok": 2.1350345611572266
+   }
+  ],
+  "gsm8k": [
+   {
+    "q": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts",
+    "gold": "70000",
+    "nll": 0.6307998895645142,
+    "nll_per_tok": 0.10513331492741902,
+    "wrong_nll": 22.354124069213867,
+    "margin_nats": 21.723324179649353
+   },
+   {
+    "q": "James decides to run 3 sprints 3 times a week.  He runs 60 meters each sprint.  ",
+    "gold": "540",
+    "nll": 0.03476421907544136,
+    "nll_per_tok": 0.00869105476886034,
+    "wrong_nll": 20.40534210205078,
+    "margin_nats": 20.37057788297534
+   },
+   {
+    "q": "Every day, Wendi feeds each of her chickens three cups of mixed chicken feed, co",
+    "gold": "20",
+    "nll": 0.021539658308029175,
+    "nll_per_tok": 0.007179886102676392,
+    "wrong_nll": 12.633193969726562,
+    "margin_nats": 12.611654311418533
+   },
+   {
+    "q": "Kylar went to the store to buy glasses for his new apartment. One glass costs $5",
+    "gold": "64",
+    "nll": 0.04696568846702576,
+    "nll_per_tok": 0.015655229489008587,
+    "wrong_nll": 11.305988311767578,
+    "margin_nats": 11.259022623300552
+   },
+   {
+    "q": "Toulouse has twice as many sheep as Charleston. Charleston has 4 times as many s",
+    "gold": "260",
+    "nll": 0.03839210793375969,
+    "nll_per_tok": 0.009598026983439922,
+    "wrong_nll": 17.259414672851562,
+    "margin_nats": 17.221022564917803
+   },
+   {
+    "q": "Carla is downloading a 200 GB file. Normally she can download 2 GB/minute, but 4",
+    "gold": "160",
+    "nll": 0.05513632670044899,
+    "nll_per_tok": 0.013784081675112247,
+    "wrong_nll": 10.273517608642578,
+    "margin_nats": 10.21838128194213
+   },
+   {
+    "q": "John drives for 3 hours at a speed of 60 mph and then turns around because he re",
+    "gold": "45",
+    "nll": 0.04095351696014404,
+    "nll_per_tok": 0.013651172320048014,
+    "wrong_nll": 11.448183059692383,
+    "margin_nats": 11.407229542732239
+   },
+   {
+    "q": "Eliza's rate per hour for the first 40 hours she works each week is $10. She als",
+    "gold": "460",
+    "nll": 0.05395165830850601,
+    "nll_per_tok": 0.013487914577126503,
+    "wrong_nll": 15.477265357971191,
+    "margin_nats": 15.423313699662685
+   },
+   {
+    "q": "A new program had 60 downloads in the first month. The number of downloads in th",
+    "gold": "366",
+    "nll": 0.04565157741308212,
+    "nll_per_tok": 0.01141289435327053,
+    "wrong_nll": 15.406673431396484,
+    "margin_nats": 15.361021853983402
+   },
+   {
+    "q": "Toula went to the bakery and bought various types of pastries. She bought 3 doze",
+    "gold": "694",
+    "nll": 0.05541874095797539,
+    "nll_per_tok": 0.013854685239493847,
+    "wrong_nll": 16.917980194091797,
+    "margin_nats": 16.86256145313382
+   },
+   {
+    "q": "Carlos is planting a lemon tree. The tree will cost $90 to plant. Each year it w",
+    "gold": "13",
+    "nll": 0.07609587907791138,
+    "nll_per_tok": 0.02536529302597046,
+    "wrong_nll": 7.0980353355407715,
+    "margin_nats": 7.02193945646286
+   },
+   {
+    "q": "Melanie is a door-to-door saleswoman. She sold a third of her vacuum cleaners at",
+    "gold": "18",
+    "nll": 0.05003352090716362,
+    "nll_per_tok": 0.016677840302387874,
+    "wrong_nll": 13.241392135620117,
+    "margin_nats": 13.191358614712954
+   },
+   {
+    "q": "In a dance class of 20 students, 20% enrolled in contemporary dance, 25% of the ",
+    "gold": "60",
+    "nll": 0.05515270307660103,
+    "nll_per_tok": 0.01838423435886701,
+    "wrong_nll": 9.256572723388672,
+    "margin_nats": 9.20142002031207
+   },
+   {
+    "q": "A merchant wants to make a choice of purchase between 2 purchase plans: jewelry ",
+    "gold": "125",
+    "nll": 0.06074770539999008,
+    "nll_per_tok": 0.01518692634999752,
+    "wrong_nll": 15.58399772644043,
+    "margin_nats": 15.52325002104044
+   },
+   {
+    "q": "Two trains leave San Rafael at the same time. They begin traveling westward, bot",
+    "gold": "230",
+    "nll": 0.060519635677337646,
+    "nll_per_tok": 0.015129908919334412,
+    "wrong_nll": 17.407691955566406,
+    "margin_nats": 17.34717231988907
+   },
+   {
+    "q": "Jill gets paid $20 per hour to teach and $30 to be a cheerleading coach. If she ",
+    "gold": "57500",
+    "nll": 0.5900794863700867,
+    "nll_per_tok": 0.09834658106168111,
+    "wrong_nll": 20.723041534423828,
+    "margin_nats": 20.13296204805374
+   },
+   {
+    "q": "Claire makes a 3 egg omelet every morning for breakfast.  How many dozens of egg",
+    "gold": "7",
+    "nll": 0.05261571332812309,
+    "nll_per_tok": 0.026307856664061546,
+    "wrong_nll": 5.533888816833496,
+    "margin_nats": 5.481273103505373
+   },
+   {
+    "q": "Marissa is hiking a 12-mile trail. She took 1 hour to walk the first 4 miles, th",
+    "gold": "6",
+    "nll": 0.04584091156721115,
+    "nll_per_tok": 0.022920455783605576,
+    "wrong_nll": 7.65516471862793,
+    "margin_nats": 7.6093238070607185
+   },
+   {
+    "q": "I have 10 liters of orange drink that are two-thirds water and I wish to add it ",
+    "gold": "15",
+    "nll": 0.02712356671690941,
+    "nll_per_tok": 0.009041188905636469,
+    "wrong_nll": 9.163639068603516,
+    "margin_nats": 9.136515501886606
+   },
+   {
+    "q": "Raymond and Samantha are cousins. Raymond was born 6 years before Samantha. Raym",
+    "gold": "14",
+    "nll": 0.025002190843224525,
+    "nll_per_tok": 0.008334063614408175,
+    "wrong_nll": 8.362142562866211,
+    "margin_nats": 8.337140372022986
+   },
+   {
+    "q": "Billy sells DVDs. He has 8 customers on Tuesday. His first 3 customers buy one D",
+    "gold": "7",
+    "nll": 0.0274689719080925,
+    "nll_per_tok": 0.01373448595404625,
+    "wrong_nll": 6.515201568603516,
+    "margin_nats": 6.487732596695423
+   },
+   {
+    "q": "A candle melts by 2 centimeters every hour that it burns. How many centimeters s",
+    "gold": "8",
+    "nll": 0.03048555925488472,
+    "nll_per_tok": 0.01524277962744236,
+    "wrong_nll": 8.087791442871094,
+    "margin_nats": 8.057305883616209
+   },
+   {
+    "q": "Kyle bought last year's best-selling book for $19.50. This is with a 25% discoun",
+    "gold": "26",
+    "nll": 0.09071630984544754,
+    "nll_per_tok": 0.030238769948482513,
+    "wrong_nll": 10.045332908630371,
+    "margin_nats": 9.954616598784924
+   },
+   {
+    "q": "Marie ordered one chicken meal that costs $12, 5 packs of milk that costs $3 eac",
+    "gold": "2",
+    "nll": 0.08376714587211609,
+    "nll_per_tok": 0.041883572936058044,
+    "wrong_nll": 8.59426212310791,
+    "margin_nats": 8.510494977235794
+   },
+   {
+    "q": "Mishka bought 3 pairs of shorts, 3 pairs of pants, and 3 pairs of shoes. One pai",
+    "gold": "243",
+    "nll": 0.030620595440268517,
+    "nll_per_tok": 0.007655148860067129,
+    "wrong_nll": 16.959823608398438,
+    "margin_nats": 16.92920301295817
+   },
+   {
+    "q": "Cynthia eats one serving of ice cream every night.  She buys cartons of ice crea",
+    "gold": "16",
+    "nll": 0.06376257538795471,
+    "nll_per_tok": 0.021254191795984905,
+    "wrong_nll": 10.233993530273438,
+    "margin_nats": 10.170230954885483
+   },
+   {
+    "q": "Henry made two stops during his 60-mile bike trip. He first stopped after 20 mil",
+    "gold": "25",
+    "nll": 0.0624503567814827,
+    "nll_per_tok": 0.020816785593827564,
+    "wrong_nll": 14.318854331970215,
+    "margin_nats": 14.256403975188732
+   },
+   {
+    "q": "Gloria is shoe shopping when she comes across a pair of boots that fit her shoe ",
+    "gold": "104",
+    "nll": 0.04121275246143341,
+    "nll_per_tok": 0.010303188115358353,
+    "wrong_nll": 18.013145446777344,
+    "margin_nats": 17.97193269431591
+   },
+   {
+    "q": "Darrell and Allen's ages are in the ratio of 7:11. If their total age now is 162",
+    "gold": "109",
+    "nll": 0.05798327550292015,
+    "nll_per_tok": 0.014495818875730038,
+    "wrong_nll": 16.311389923095703,
+    "margin_nats": 16.253406647592783
+   },
+   {
+    "q": "Gunter is trying to count the jelly beans in a jar. He asks his friends how many",
+    "gold": "80",
+    "nll": 0.04231962934136391,
+    "nll_per_tok": 0.01410654311378797,
+    "wrong_nll": 9.662761688232422,
+    "margin_nats": 9.620442058891058
+   },
+   {
+    "q": "John takes care of 10 dogs.  Each dog takes .5 hours a day to walk and take care",
+    "gold": "35",
+    "nll": 0.03439658135175705,
+    "nll_per_tok": 0.01146552711725235,
+    "wrong_nll": 12.080196380615234,
+    "margin_nats": 12.045799799263477
+   },
+   {
+    "q": "Gretchen has 110 coins. There are 30 more gold coins than silver coins. How many",
+    "gold": "70",
+    "nll": 0.05079031363129616,
+    "nll_per_tok": 0.016930104543765385,
+    "wrong_nll": 3.520569324493408,
+    "margin_nats": 3.469779010862112
+   },
+   {
+    "q": "Siobhan has 2 fewer jewels than Aaron. Aaron has 5 more jewels than half of Raym",
+    "gold": "23",
+    "nll": 0.0696694552898407,
+    "nll_per_tok": 0.02322315176328023,
+    "wrong_nll": 11.456961631774902,
+    "margin_nats": 11.387292176485062
+   },
+   {
+    "q": "Mike plays ping pong for 40 minutes.  In the first 20 minutes, he scores 4 point",
+    "gold": "9",
+    "nll": 0.049233585596084595,
+    "nll_per_tok": 0.024616792798042297,
+    "wrong_nll": 7.187928199768066,
+    "margin_nats": 7.138694614171982
+   },
+   {
+    "q": "Terry eats 2 yogurts a day.  They are currently on sale at 4 yogurts for $5.00. ",
+    "gold": "75",
+    "nll": 0.11333907395601273,
+    "nll_per_tok": 0.037779691318670906,
+    "wrong_nll": 12.194733619689941,
+    "margin_nats": 12.081394545733929
+   },
+   {
+    "q": "John plans to sell all his toys and use the money to buy video games. He has 13 ",
+    "gold": "2",
+    "nll": 0.07503293454647064,
+    "nll_per_tok": 0.03751646727323532,
+    "wrong_nll": 7.800789833068848,
+    "margin_nats": 7.725756898522377
+   },
+   {
+    "q": "John runs 60 miles a week. He runs 3 days a week.  He runs 3 hours the first day",
+    "gold": "10",
+    "nll": 0.04004114121198654,
+    "nll_per_tok": 0.01334704707066218,
+    "wrong_nll": 13.526945114135742,
+    "margin_nats": 13.486903972923756
+   },
+   {
+    "q": "Dana can run at a rate of speed four times faster than she can walk, but she can",
+    "gold": "18",
+    "nll": 0.027805976569652557,
+    "nll_per_tok": 0.009268658856550852,
+    "wrong_nll": 12.153745651245117,
+    "margin_nats": 12.125939674675465
+   },
+   {
+    "q": "Brandon's iPhone is four times as old as Ben's iPhone. Ben's iPhone is two times",
+    "gold": "8",
+    "nll": 0.030867863446474075,
+    "nll_per_tok": 0.015433931723237038,
+    "wrong_nll": 10.39609146118164,
+    "margin_nats": 10.365223597735167
+   },
+   {
+    "q": "The great dragon, Perg, sat high atop mount Farbo, breathing fire upon anything ",
+    "gold": "200",
+    "nll": 0.03843722864985466,
+    "nll_per_tok": 0.009609307162463665,
+    "wrong_nll": 13.925216674804688,
+    "margin_nats": 13.886779446154833
+   },
+   {
+    "q": "Grandma Jones baked 5 apple pies for the fireman's luncheon.  She cut each pie i",
+    "gold": "26",
+    "nll": 0.032153110951185226,
+    "nll_per_tok": 0.010717703650395075,
+    "wrong_nll": 11.294954299926758,
+    "margin_nats": 11.262801188975573
+   },
+   {
+    "q": "According to its nutritional info, a bag of chips has 250 calories per serving. ",
+    "gold": "48",
+    "nll": 0.058997251093387604,
+    "nll_per_tok": 0.019665750364462536,
+    "wrong_nll": 9.850492477416992,
+    "margin_nats": 9.791495226323605
+   },
+   {
+    "q": "Charlie wants to sell beeswax candles.  For every pound of beeswax, he can make ",
+    "gold": "20",
+    "nll": 0.04647081717848778,
+    "nll_per_tok": 0.01549027239282926,
+    "wrong_nll": 14.217611312866211,
+    "margin_nats": 14.171140495687723
+   },
+   {
+    "q": "Meredith is a freelance blogger who writes about health topics and submits to cl",
+    "gold": "104",
+    "nll": 0.045756593346595764,
+    "nll_per_tok": 0.011439148336648941,
+    "wrong_nll": 18.245031356811523,
+    "margin_nats": 18.199274763464928
+   },
+   {
+    "q": "Candice put 80 post-it notes in her purse before she headed out to her job at th",
+    "gold": "163",
+    "nll": 0.02967861108481884,
+    "nll_per_tok": 0.00741965277120471,
+    "wrong_nll": 11.885126113891602,
+    "margin_nats": 11.855447502806783
+   },
+   {
+    "q": "John buys twice as many red ties as blue ties.  The red ties cost 50% more than ",
+    "gold": "800",
+    "nll": 0.08397376537322998,
+    "nll_per_tok": 0.020993441343307495,
+    "wrong_nll": 17.93060302734375,
+    "margin_nats": 17.84662926197052
+   },
+   {
+    "q": "Tracy used a piece of wire 4 feet long to support tomato plants in the garden. T",
+    "gold": "8",
+    "nll": 0.02526528388261795,
+    "nll_per_tok": 0.012632641941308975,
+    "wrong_nll": 9.241250991821289,
+    "margin_nats": 9.215985707938671
+   },
+   {
+    "q": "Richard lives in an apartment building with 15 floors. Each floor contains 8 uni",
+    "gold": "30",
+    "nll": 0.030262229964137077,
+    "nll_per_tok": 0.010087409988045692,
+    "wrong_nll": 10.475276947021484,
+    "margin_nats": 10.445014717057347
+   }
+  ]
+ },
+ "verdicts": {
+  "sanity_needle_used_spine": {
+   "mean_ctrl_minus_real": 13.047821611166,
+   "pass_ge_2.0": true
+  },
+  "NIAH_codec": {
+   "mean_delta_nats": 0.05818132162094125,
+   "verdict": "LIVE"
+  },
+  "GSM8K_codec": {
+   "mean_gold_nll_delta_per_tok": -0.0008921730008700654,
+   "sign_agreement": "48/48",
+   "pass_nll": true,
+   "pass_agree": true,
+   "verdict": "LIVE"
+  },
+  "GSM8K_spine_correct_prefers_gold": 48,
+  "GSM8K_wf_correct_prefers_gold": 48
+ },
+ "runtime_sec": 5261.679743051529
+}

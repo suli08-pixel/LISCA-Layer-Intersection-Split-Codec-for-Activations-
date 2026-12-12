@@ -1,0 +1,118 @@
+{
+ "model": "D:\\\u041b\u0418\u0421\u0410\\models\\qwen25-1.5b",
+ "baseline": 13.939066957337012,
+ "results": [
+  {
+   "codec": "naive_tok",
+   "bits": 2,
+   "eff_bits": 2.125,
+   "ppl": 31130.548453281983,
+   "dppl_pct": 223233.08641505596
+  },
+  {
+   "codec": "kivi",
+   "bits": 2,
+   "eff_bits": 3.0,
+   "ppl": 18.174766739996553,
+   "dppl_pct": 30.38725472532453
+  },
+  {
+   "codec": "pca_uniform",
+   "bits": 2,
+   "eff_bits": 2.0,
+   "ppl": 49.21000344779336,
+   "dppl_pct": 253.03656692667676
+  },
+  {
+   "codec": "pca_wf",
+   "bits": 2,
+   "eff_bits": 2.0,
+   "ppl": 23.10198135830371,
+   "dppl_pct": 65.7354931216804
+  },
+  {
+   "codec": "naive_tok",
+   "bits": 3,
+   "eff_bits": 3.125,
+   "ppl": 8113.540454943035,
+   "dppl_pct": 58107.199088547066
+  },
+  {
+   "codec": "kivi",
+   "bits": 3,
+   "eff_bits": 4.0,
+   "ppl": 14.30928744854859,
+   "dppl_pct": 2.6559919135527688
+  },
+  {
+   "codec": "pca_uniform",
+   "bits": 3,
+   "eff_bits": 3.0,
+   "ppl": 17.995564205997386,
+   "dppl_pct": 29.101641172081337
+  },
+  {
+   "codec": "pca_wf",
+   "bits": 3,
+   "eff_bits": 3.0,
+   "ppl": 15.801952445011484,
+   "dppl_pct": 13.364491994881455
+  },
+  {
+   "codec": "naive_tok",
+   "bits": 4,
+   "eff_bits": 4.125,
+   "ppl": 13234.212493652807,
+   "dppl_pct": 94843.31675253776
+  },
+  {
+   "codec": "kivi",
+   "bits": 4,
+   "eff_bits": 5.0,
+   "ppl": 14.106346794987637,
+   "dppl_pct": 1.20007915997975
+  },
+  {
+   "codec": "pca_uniform",
+   "bits": 4,
+   "eff_bits": 4.0,
+   "ppl": 15.22572542970387,
+   "dppl_pct": 9.230592523193293
+  },
+  {
+   "codec": "pca_wf",
+   "bits": 4,
+   "eff_bits": 4.0,
+   "ppl": 14.727222370204764,
+   "dppl_pct": 5.654291031674075
+  },
+  {
+   "codec": "naive_tok",
+   "bits": 6,
+   "eff_bits": 6.125,
+   "ppl": 10083.270430537936,
+   "dppl_pct": 72238.20212930732
+  },
+  {
+   "codec": "kivi",
+   "bits": 6,
+   "eff_bits": 7.0,
+   "ppl": 13.918888177939237,
+   "dppl_pct": -0.1447642045162345
+  },
+  {
+   "codec": "pca_uniform",
+   "bits": 6,
+   "eff_bits": 6.0,
+   "ppl": 14.250705996413892,
+   "dppl_pct": 2.2357238115772393
+  },
+  {
+   "codec": "pca_wf",
+   "bits": 6,
+   "eff_bits": 6.0,
+   "ppl": 14.150574719545038,
+   "dppl_pct": 1.5173738877600762
+  }
+ ]
+}
