@@ -1,0 +1,73 @@
+{
+ "test": "T21 KIVI + fp16 residual window, equal effective bits, dense KV site",
+ "date": "2026-12-12",
+ "rig": "hibrid",
+ "prereg": "workspace commit 83f3b82 (before numbers)",
+ "model": "D:\\\u041b\u0418\u0421\u0410\\models\\qwen25-1.5b",
+ "baseline": 13.308007111970019,
+ "note_eff": "per-run eff_bits columns in raw JSONs are computed by the harness on a 64-token calibration slice; the window term 16W/T is therefore overcharged there. True combined eff at the measured T=512 window: kivi_rw = bits+1.5 (K: bits+2 incl. +1.0 window; V: bits+1). Harness constants (G=32, W=32, K-only window) per preregistration.",
+ "note_site": "baseline differs from published T18 (13.308 vs 13.939): different window sampling in the third-party rerun; all T21 comparisons are INTRA-run only.",
+ "results": [
+  {
+   "codec": "kivi_rw",
+   "bits": 2,
+   "eff_bits_true": 3.5,
+   "dppl_pct": 25.885
+  },
+  {
+   "codec": "kivi_rw",
+   "bits": 3,
+   "eff_bits_true": 4.5,
+   "dppl_pct": 2.604
+  },
+  {
+   "codec": "kivi_rw",
+   "bits": 4,
+   "eff_bits_true": 5.5,
+   "dppl_pct": 0.611
+  },
+  {
+   "codec": "kivi_rw",
+   "bits": 6,
+   "eff_bits_true": 7.5,
+   "dppl_pct": 0.0
+  },
+  {
+   "codec": "pca_wf",
+   "bits": 3,
+   "eff_bits_true": 3.0,
+   "dppl_pct": 12.539
+  },
+  {
+   "codec": "pca_wf",
+   "bits": 4,
+   "eff_bits_true": 4.0,
+   "dppl_pct": 4.69
+  },
+  {
+   "codec": "pca_wf",
+   "bits": 5,
+   "eff_bits_true": 5.0,
+   "dppl_pct": 2.97
+  },
+  {
+   "codec": "pca_wf",
+   "bits": 6,
+   "eff_bits_true": 6.0,
+   "dppl_pct": 1.777
+  },
+  {
+   "codec": "pca_wf",
+   "bits": 7,
+   "eff_bits_true": 7.0,
+   "dppl_pct": 1.433
+  },
+  {
+   "codec": "pca_wf",
+   "bits": 8,
+   "eff_bits_true": 8.0,
+   "dppl_pct": 1.513
+  }
+ ],
+ "verdict": "descriptive (as preregistered): on this dense-KV site, KIVI+charged-window beats pca_wf at eff>=4.5 (interpolated pca_wf 4.5~3.8, 5.5~2.4 vs kivi_rw 2.60/0.61; at 7-8 bits pca_wf plateaus at +1.4..1.5 while kivi_rw reaches 0 at 7.5). pca_wf wins only in the low-bit regime (eff 3.0-3.5: +12.5/~+8 vs +25.9 - window cannot rescue 2-bit collapse). pca_wf high-bit plateau is an observed property of the harness quantizer on this site, reported without spin. Does not touch the routing-wire claim (different object: discrete top-k streams, not dense KV)."
+}
