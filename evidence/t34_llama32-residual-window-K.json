@@ -1,0 +1,37 @@
+{
+ "model": "llama32-1b-t34",
+ "win": 512,
+ "windows": 12,
+ "cal_tokens": 1024,
+ "layers": 16,
+ "ppl_spine": 15.3952,
+ "support_tokens": 6132,
+ "modes": {
+  "spine": {
+   "bits_eff_per_elem": 0,
+   "ppl": 15.3952,
+   "dPPL_pct": 0.0
+  },
+  "identity": {
+   "bits_eff_per_elem": 0,
+   "ppl": 15.3952,
+   "dPPL_pct": 0.0
+  },
+  "wf_K4_anchor": {
+   "bits_eff_per_elem": 4.0,
+   "ppl": 15.5582,
+   "dPPL_pct": 1.059
+  },
+  "kivi_rw3": {
+   "bits_eff_per_elem": 4.0,
+   "ppl": 18.1185,
+   "dPPL_pct": 17.689
+  },
+  "wf_rw3": {
+   "bits_eff_per_elem": 4.0,
+   "ppl": 16.0538,
+   "dPPL_pct": 4.278
+  }
+ },
+ "runtime_sec": 1008.4
+}
