@@ -1,0 +1,57 @@
+{
+ "model": "llama32-1b-t33",
+ "win": 512,
+ "windows": 12,
+ "cal_tokens": 1024,
+ "layers": 16,
+ "ppl_spine": 15.3952,
+ "support_tokens": 6132,
+ "modes": {
+  "spine": {
+   "bits": 0,
+   "ppl": 15.3952,
+   "dPPL_pct": 0.0
+  },
+  "identity": {
+   "bits": 0,
+   "ppl": 15.3952,
+   "dPPL_pct": 0.0
+  },
+  "wf_K2048_V2048": {
+   "bits": 4096,
+   "ppl": 15.9057,
+   "dPPL_pct": 3.316
+  },
+  "wf_K2560_V1536": {
+   "bits": 4096,
+   "ppl": 16.6182,
+   "dPPL_pct": 7.944
+  },
+  "wf_K1536_V2560": {
+   "bits": 4096,
+   "ppl": 16.2051,
+   "dPPL_pct": 5.261
+  },
+  "wf_K3072_V1024": {
+   "bits": 4096,
+   "ppl": 23.8651,
+   "dPPL_pct": 55.016
+  },
+  "wf_K1024_V3072": {
+   "bits": 4096,
+   "ppl": 18.4074,
+   "dPPL_pct": 19.566
+  },
+  "nv_K3_V5": {
+   "bits": 4096,
+   "ppl": 21.0827,
+   "dPPL_pct": 36.943
+  },
+  "nv_K5_V3": {
+   "bits": 4096,
+   "ppl": 21.9252,
+   "dPPL_pct": 42.416
+  }
+ },
+ "runtime_sec": 1872.1
+}
