@@ -1,0 +1,361 @@
+{
+ "model": "llama32-1b-t29",
+ "win": 512,
+ "windows": 12,
+ "cal_tokens": 1024,
+ "layers": 16,
+ "ppl_spine": 15.3952,
+ "support_tokens": 6132,
+ "t29a_median_share": {
+  "Kpre": 13.87,
+  "Kpost": 11.91,
+  "V": 14.84
+ },
+ "t29a": {
+  "L00": {
+   "Kpre": {
+    "d": 512,
+    "signal": 69,
+    "share_pct": 13.48
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 64,
+    "share_pct": 12.5
+   },
+   "V": {
+    "d": 512,
+    "signal": 80,
+    "share_pct": 15.62
+   }
+  },
+  "L01": {
+   "Kpre": {
+    "d": 512,
+    "signal": 71,
+    "share_pct": 13.87
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 61,
+    "share_pct": 11.91
+   },
+   "V": {
+    "d": 512,
+    "signal": 77,
+    "share_pct": 15.04
+   }
+  },
+  "L02": {
+   "Kpre": {
+    "d": 512,
+    "signal": 77,
+    "share_pct": 15.04
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 59,
+    "share_pct": 11.52
+   },
+   "V": {
+    "d": 512,
+    "signal": 77,
+    "share_pct": 15.04
+   }
+  },
+  "L03": {
+   "Kpre": {
+    "d": 512,
+    "signal": 75,
+    "share_pct": 14.65
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 55,
+    "share_pct": 10.74
+   },
+   "V": {
+    "d": 512,
+    "signal": 77,
+    "share_pct": 15.04
+   }
+  },
+  "L04": {
+   "Kpre": {
+    "d": 512,
+    "signal": 73,
+    "share_pct": 14.26
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 58,
+    "share_pct": 11.33
+   },
+   "V": {
+    "d": 512,
+    "signal": 75,
+    "share_pct": 14.65
+   }
+  },
+  "L05": {
+   "Kpre": {
+    "d": 512,
+    "signal": 69,
+    "share_pct": 13.48
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 63,
+    "share_pct": 12.3
+   },
+   "V": {
+    "d": 512,
+    "signal": 75,
+    "share_pct": 14.65
+   }
+  },
+  "L06": {
+   "Kpre": {
+    "d": 512,
+    "signal": 69,
+    "share_pct": 13.48
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 57,
+    "share_pct": 11.13
+   },
+   "V": {
+    "d": 512,
+    "signal": 74,
+    "share_pct": 14.45
+   }
+  },
+  "L07": {
+   "Kpre": {
+    "d": 512,
+    "signal": 74,
+    "share_pct": 14.45
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 62,
+    "share_pct": 12.11
+   },
+   "V": {
+    "d": 512,
+    "signal": 75,
+    "share_pct": 14.65
+   }
+  },
+  "L08": {
+   "Kpre": {
+    "d": 512,
+    "signal": 71,
+    "share_pct": 13.87
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 65,
+    "share_pct": 12.7
+   },
+   "V": {
+    "d": 512,
+    "signal": 72,
+    "share_pct": 14.06
+   }
+  },
+  "L09": {
+   "Kpre": {
+    "d": 512,
+    "signal": 73,
+    "share_pct": 14.26
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 61,
+    "share_pct": 11.91
+   },
+   "V": {
+    "d": 512,
+    "signal": 75,
+    "share_pct": 14.65
+   }
+  },
+  "L10": {
+   "Kpre": {
+    "d": 512,
+    "signal": 72,
+    "share_pct": 14.06
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 61,
+    "share_pct": 11.91
+   },
+   "V": {
+    "d": 512,
+    "signal": 76,
+    "share_pct": 14.84
+   }
+  },
+  "L11": {
+   "Kpre": {
+    "d": 512,
+    "signal": 68,
+    "share_pct": 13.28
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 58,
+    "share_pct": 11.33
+   },
+   "V": {
+    "d": 512,
+    "signal": 78,
+    "share_pct": 15.23
+   }
+  },
+  "L12": {
+   "Kpre": {
+    "d": 512,
+    "signal": 70,
+    "share_pct": 13.67
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 56,
+    "share_pct": 10.94
+   },
+   "V": {
+    "d": 512,
+    "signal": 76,
+    "share_pct": 14.84
+   }
+  },
+  "L13": {
+   "Kpre": {
+    "d": 512,
+    "signal": 68,
+    "share_pct": 13.28
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 57,
+    "share_pct": 11.13
+   },
+   "V": {
+    "d": 512,
+    "signal": 77,
+    "share_pct": 15.04
+   }
+  },
+  "L14": {
+   "Kpre": {
+    "d": 512,
+    "signal": 64,
+    "share_pct": 12.5
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 62,
+    "share_pct": 12.11
+   },
+   "V": {
+    "d": 512,
+    "signal": 74,
+    "share_pct": 14.45
+   }
+  },
+  "L15": {
+   "Kpre": {
+    "d": 512,
+    "signal": 68,
+    "share_pct": 13.28
+   },
+   "Kpost": {
+    "d": 512,
+    "signal": 57,
+    "share_pct": 11.13
+   },
+   "V": {
+    "d": 512,
+    "signal": 76,
+    "share_pct": 14.84
+   }
+  }
+ },
+ "modes": {
+  "spine": {
+   "bits": 0,
+   "ppl": 15.3952,
+   "dPPL_pct": 0.0
+  },
+  "identity": {
+   "bits": 0,
+   "ppl": 15.3952,
+   "dPPL_pct": 0.0
+  },
+  "wf_B2048_K": {
+   "bits": 2048,
+   "ppl": 15.5582,
+   "dPPL_pct": 1.059
+  },
+  "nv_B2048_K": {
+   "bits": 2048,
+   "ppl": 15.8787,
+   "dPPL_pct": 3.141
+  },
+  "wf_B2048_V": {
+   "bits": 2049,
+   "ppl": 15.7565,
+   "dPPL_pct": 2.347
+  },
+  "nv_B2048_V": {
+   "bits": 2049,
+   "ppl": 16.7071,
+   "dPPL_pct": 8.522
+  },
+  "wf_B2048_KV": {
+   "bits": 2049,
+   "ppl": 15.9057,
+   "dPPL_pct": 3.316
+  },
+  "nv_B2048_KV": {
+   "bits": 2049,
+   "ppl": 17.4076,
+   "dPPL_pct": 13.072
+  },
+  "wf_B4096_K": {
+   "bits": 4096,
+   "ppl": 15.3915,
+   "dPPL_pct": -0.024
+  },
+  "nv_B4096_K": {
+   "bits": 4096,
+   "ppl": 15.3965,
+   "dPPL_pct": 0.008
+  },
+  "wf_B4096_V": {
+   "bits": 4097,
+   "ppl": 15.4419,
+   "dPPL_pct": 0.304
+  },
+  "nv_B4096_V": {
+   "bits": 4097,
+   "ppl": 15.4015,
+   "dPPL_pct": 0.041
+  },
+  "wf_B4096_KV": {
+   "bits": 4097,
+   "ppl": 15.4453,
+   "dPPL_pct": 0.325
+  },
+  "nv_B4096_KV": {
+   "bits": 4097,
+   "ppl": 15.403,
+   "dPPL_pct": 0.05
+  }
+ },
+ "runtime_sec": 2991.3
+}

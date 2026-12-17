@@ -1,0 +1,112 @@
+{
+ "model": "llama32-1b-t32",
+ "win": 512,
+ "windows": 12,
+ "cal_tokens": 1024,
+ "layers": 16,
+ "ppl_spine": 15.3952,
+ "support_tokens": 6132,
+ "modes": {
+  "spine": {
+   "bits": 0,
+   "ppl": 15.3952,
+   "dPPL_pct": 0.0
+  },
+  "identity": {
+   "bits": 0,
+   "ppl": 15.3952,
+   "dPPL_pct": 0.0
+  },
+  "wf_B2048_K": {
+   "bits": 2048,
+   "ppl": 15.5582,
+   "dPPL_pct": 1.059
+  },
+  "kivi_B2048_K": {
+   "bits": 2048,
+   "ppl": 15.6497,
+   "dPPL_pct": 1.653
+  },
+  "nv_B2048_K": {
+   "bits": 2048,
+   "ppl": 15.8196,
+   "dPPL_pct": 2.757
+  },
+  "wf_B2048_V": {
+   "bits": 2049,
+   "ppl": 15.7565,
+   "dPPL_pct": 2.347
+  },
+  "kivi_B2048_V": {
+   "bits": 2048,
+   "ppl": 15.9786,
+   "dPPL_pct": 3.789
+  },
+  "nv_B2048_V": {
+   "bits": 2048,
+   "ppl": 16.7922,
+   "dPPL_pct": 9.074
+  },
+  "wf_B2048_KV": {
+   "bits": 2049,
+   "ppl": 15.9057,
+   "dPPL_pct": 3.316
+  },
+  "kivi_B2048_KV": {
+   "bits": 2048,
+   "ppl": 16.3982,
+   "dPPL_pct": 6.515
+  },
+  "nv_B2048_KV": {
+   "bits": 2048,
+   "ppl": 17.4159,
+   "dPPL_pct": 13.126
+  },
+  "wf_B3072_K": {
+   "bits": 3072,
+   "ppl": 15.3907,
+   "dPPL_pct": -0.029
+  },
+  "kivi_B3072_K": {
+   "bits": 3072,
+   "ppl": 15.3895,
+   "dPPL_pct": -0.037
+  },
+  "nv_B3072_K": {
+   "bits": 3072,
+   "ppl": 15.4215,
+   "dPPL_pct": 0.171
+  },
+  "wf_B3072_V": {
+   "bits": 3073,
+   "ppl": 15.4297,
+   "dPPL_pct": 0.224
+  },
+  "kivi_B3072_V": {
+   "bits": 3072,
+   "ppl": 15.3891,
+   "dPPL_pct": -0.04
+  },
+  "nv_B3072_V": {
+   "bits": 3072,
+   "ppl": 15.4932,
+   "dPPL_pct": 0.637
+  },
+  "wf_B3072_KV": {
+   "bits": 3073,
+   "ppl": 15.44,
+   "dPPL_pct": 0.291
+  },
+  "kivi_B3072_KV": {
+   "bits": 3072,
+   "ppl": 15.3867,
+   "dPPL_pct": -0.055
+  },
+  "nv_B3072_KV": {
+   "bits": 3072,
+   "ppl": 15.5063,
+   "dPPL_pct": 0.722
+  }
+ },
+ "runtime_sec": 4278.5
+}
