@@ -12,7 +12,6 @@ import sys
 import time
 
 import numpy as np
-import torch
 
 from .entropy import encode_frame, decode_frame
 from .predictor import route_stats
@@ -22,6 +21,10 @@ from .wire import IdWire
 
 
 def _load_capture(path: str):
+    try:
+        import torch
+    except ImportError as e:
+        sys.exit("capture loading needs torch: pip install 'lisca-moe[capture]'")
     d = torch.load(path, map_location="cpu")
     ids = d["ids"].numpy().astype(np.int64)
     w = d["w"].numpy().astype(np.float64)
