@@ -1,0 +1,87 @@
+{
+ "L": 8192,
+ "threads": 12,
+ "avg_step_s": 15.342028399998526,
+ "top_modules_share": [
+  [
+   "kv_b_proj",
+   14.542,
+   0.9478
+  ],
+  [
+   "q_proj",
+   0.01,
+   0.0007
+  ],
+  [
+   "shared_experts.gate_proj",
+   0.009,
+   0.0006
+  ],
+  [
+   "shared_experts.up_proj",
+   0.009,
+   0.0006
+  ],
+  [
+   "shared_experts.down_proj",
+   0.009,
+   0.0006
+  ],
+  [
+   "o_proj",
+   0.008,
+   0.0005
+  ],
+  [
+   "kv_a_proj_with_mqa",
+   0.002,
+   0.0002
+  ],
+  [
+   "gate_proj",
+   0.002,
+   0.0001
+  ],
+  [
+   "up_proj",
+   0.001,
+   0.0001
+  ],
+  [
+   "down_proj",
+   0.001,
+   0.0001
+  ]
+ ],
+ "kv_b_proj_total_s": 14.542,
+ "kv_b_proj_share": 0.9479,
+ "matmul_gflops_bf16": 63.9,
+ "matmul_gflops_fp32": 714.3,
+ "prefill_top": [
+  [
+   "L0.mlp.gate_proj",
+   4.46
+  ],
+  [
+   "L0.mlp.up_proj",
+   3.88
+  ],
+  [
+   "L0.mlp.down_proj",
+   3.65
+  ],
+  [
+   "L1.self_attn.q_proj",
+   1.2
+  ],
+  [
+   "L0.self_attn.q_proj",
+   1.1
+  ],
+  [
+   "L2.self_attn.q_proj",
+   1.1
+  ]
+ ]
+}

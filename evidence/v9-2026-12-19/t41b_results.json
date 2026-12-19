@@ -1,0 +1,135 @@
+{
+ "model": "qwen25-7b-t41b-fp16cuda",
+ "win": 512,
+ "windows": 12,
+ "cal_tokens": 1024,
+ "layers": 28,
+ "d_kv": 512,
+ "ppl_spine": 9.0863,
+ "support_tokens": 6132,
+ "modes": {
+  "spine": {
+   "bits": 0,
+   "ppl": 9.0863,
+   "dPPL_pct": 0.0
+  },
+  "identity": {
+   "bits": 0,
+   "ppl": 9.0858,
+   "dPPL_pct": -0.005
+  },
+  "wf_B2048_K": {
+   "bits": 2049,
+   "ppl": 9.1355,
+   "dPPL_pct": 0.542
+  },
+  "wfo_B2048_K": {
+   "bits": 2049,
+   "ppl": 9.5343,
+   "dPPL_pct": 4.931
+  },
+  "kivi_B2048_K": {
+   "bits": 2048,
+   "ppl": 9.2551,
+   "dPPL_pct": 1.858
+  },
+  "wf_B2048_V": {
+   "bits": 2048,
+   "ppl": 11.3171,
+   "dPPL_pct": 24.552
+  },
+  "wfo_B2048_V": {
+   "bits": 2048,
+   "ppl": 12.5983,
+   "dPPL_pct": 38.652
+  },
+  "kivi_B2048_V": {
+   "bits": 2048,
+   "ppl": 9.2905,
+   "dPPL_pct": 2.248
+  },
+  "wf_B2048_KV": {
+   "bits": 2048,
+   "ppl": 11.4298,
+   "dPPL_pct": 25.792
+  },
+  "wfo_B2048_KV": {
+   "bits": 2048,
+   "ppl": 12.8346,
+   "dPPL_pct": 41.253
+  },
+  "kivi_B2048_KV": {
+   "bits": 2048,
+   "ppl": 9.5185,
+   "dPPL_pct": 4.757
+  },
+  "wf_B3072_K": {
+   "bits": 3072,
+   "ppl": 9.0836,
+   "dPPL_pct": -0.029
+  },
+  "wfo_B3072_K": {
+   "bits": 3072,
+   "ppl": 9.1642,
+   "dPPL_pct": 0.857
+  },
+  "kivi_B3072_K": {
+   "bits": 3072,
+   "ppl": 9.0944,
+   "dPPL_pct": 0.09
+  },
+  "wf_B3072_V": {
+   "bits": 3073,
+   "ppl": 11.1881,
+   "dPPL_pct": 23.131
+  },
+  "wfo_B3072_V": {
+   "bits": 3073,
+   "ppl": 11.2516,
+   "dPPL_pct": 23.831
+  },
+  "kivi_B3072_V": {
+   "bits": 3072,
+   "ppl": 9.0841,
+   "dPPL_pct": -0.024
+  },
+  "wf_B3072_KV": {
+   "bits": 3073,
+   "ppl": 11.1856,
+   "dPPL_pct": 23.104
+  },
+  "wfo_B3072_KV": {
+   "bits": 3073,
+   "ppl": 11.4098,
+   "dPPL_pct": 25.572
+  },
+  "kivi_B3072_KV": {
+   "bits": 3072,
+   "ppl": 9.0795,
+   "dPPL_pct": -0.074
+  }
+ },
+ "alloc": {
+  "K_B2048": {
+   "dirs": 14336,
+   "zero_dirs_frac": 0.0109,
+   "zero_lambda_mass_frac": 0.0
+  },
+  "K_B3072": {
+   "dirs": 14336,
+   "zero_dirs_frac": 0.0013,
+   "zero_lambda_mass_frac": 0.0
+  },
+  "V_B2048": {
+   "dirs": 14336,
+   "zero_dirs_frac": 0.0217,
+   "zero_lambda_mass_frac": 0.0
+  },
+  "V_B3072": {
+   "dirs": 14336,
+   "zero_dirs_frac": 0.0212,
+   "zero_lambda_mass_frac": 0.0
+  }
+ },
+ "runtime_sec": 826.7
+}

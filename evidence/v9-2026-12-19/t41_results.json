@@ -1,0 +1,143 @@
+{
+ "model": "qwen25-7b-t41-fp16cuda",
+ "win": 512,
+ "windows": 12,
+ "cal_tokens": 1024,
+ "layers": 28,
+ "d_kv": 512,
+ "ppl_spine": 9.0864,
+ "support_tokens": 6132,
+ "modes": {
+  "spine": {
+   "bits": 0,
+   "ppl": 9.0864,
+   "dPPL_pct": 0.0
+  },
+  "identity": {
+   "bits": 0,
+   "ppl": 9.086,
+   "dPPL_pct": -0.004
+  },
+  "wf_B2048_K": {
+   "bits": 2049,
+   "ppl": 9.1472,
+   "dPPL_pct": 0.67
+  },
+  "wf2_B2048_K": {
+   "bits": 2049,
+   "ppl": 9.3504,
+   "dPPL_pct": 2.905
+  },
+  "kivi_B2048_K": {
+   "bits": 2048,
+   "ppl": 9.2687,
+   "dPPL_pct": 2.006
+  },
+  "nv_B2048_K": {
+   "bits": 2048,
+   "ppl": 9.4965,
+   "dPPL_pct": 4.513
+  },
+  "wf_B2048_V": {
+   "bits": 2048,
+   "ppl": 11.2995,
+   "dPPL_pct": 24.356
+  },
+  "wf2_B2048_V": {
+   "bits": 2048,
+   "ppl": 11.5878,
+   "dPPL_pct": 27.529
+  },
+  "kivi_B2048_V": {
+   "bits": 2048,
+   "ppl": 9.2948,
+   "dPPL_pct": 2.293
+  },
+  "nv_B2048_V": {
+   "bits": 2048,
+   "ppl": 9.4126,
+   "dPPL_pct": 3.59
+  },
+  "wf_B2048_KV": {
+   "bits": 2048,
+   "ppl": 11.3968,
+   "dPPL_pct": 25.427
+  },
+  "wf2_B2048_KV": {
+   "bits": 2048,
+   "ppl": 11.8485,
+   "dPPL_pct": 30.398
+  },
+  "kivi_B2048_KV": {
+   "bits": 2048,
+   "ppl": 9.4632,
+   "dPPL_pct": 4.147
+  },
+  "nv_B2048_KV": {
+   "bits": 2048,
+   "ppl": 9.7769,
+   "dPPL_pct": 7.599
+  },
+  "wf_B3072_K": {
+   "bits": 3073,
+   "ppl": 9.0858,
+   "dPPL_pct": -0.006
+  },
+  "wf2_B3072_K": {
+   "bits": 3073,
+   "ppl": 9.0972,
+   "dPPL_pct": 0.119
+  },
+  "kivi_B3072_K": {
+   "bits": 3072,
+   "ppl": 9.0983,
+   "dPPL_pct": 0.131
+  },
+  "nv_B3072_K": {
+   "bits": 3072,
+   "ppl": 9.1949,
+   "dPPL_pct": 1.194
+  },
+  "wf_B3072_V": {
+   "bits": 3073,
+   "ppl": 11.1866,
+   "dPPL_pct": 23.114
+  },
+  "wf2_B3072_V": {
+   "bits": 3073,
+   "ppl": 11.1632,
+   "dPPL_pct": 22.856
+  },
+  "kivi_B3072_V": {
+   "bits": 3072,
+   "ppl": 9.0836,
+   "dPPL_pct": -0.031
+  },
+  "nv_B3072_V": {
+   "bits": 3072,
+   "ppl": 9.0812,
+   "dPPL_pct": -0.057
+  },
+  "wf_B3072_KV": {
+   "bits": 3073,
+   "ppl": 11.1929,
+   "dPPL_pct": 23.183
+  },
+  "wf2_B3072_KV": {
+   "bits": 3073,
+   "ppl": 11.1739,
+   "dPPL_pct": 22.974
+  },
+  "kivi_B3072_KV": {
+   "bits": 3072,
+   "ppl": 9.0872,
+   "dPPL_pct": 0.009
+  },
+  "nv_B3072_KV": {
+   "bits": 3072,
+   "ppl": 9.1833,
+   "dPPL_pct": 1.067
+  }
+ },
+ "runtime_sec": 1128.9
+}

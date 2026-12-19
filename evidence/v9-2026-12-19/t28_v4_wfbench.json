@@ -1,0 +1,298 @@
+[
+ {
+  "name": "CSA_il2",
+  "d": 640,
+  "n": 1536,
+  "B1024": {
+   "bits_per_dir_uniform": 1,
+   "mse_uniform": 0.44484261647822887,
+   "mse_wf": 0.16104050849331983,
+   "ratio": 0.362,
+   "maxbits_wf": 76,
+   "nz_dirs": 473
+  },
+  "B2048": {
+   "bits_per_dir_uniform": 3,
+   "mse_uniform": 0.03640504850087119,
+   "mse_wf": 0.011976943198761133,
+   "ratio": 0.329,
+   "maxbits_wf": 76,
+   "nz_dirs": 528
+  },
+  "B4096": {
+   "bits_per_dir_uniform": 6,
+   "mse_uniform": 0.000331095331727295,
+   "mse_wf": 0.00011463499941500617,
+   "ratio": 0.3462,
+   "maxbits_wf": 76,
+   "nz_dirs": 640
+  },
+  "B8192": {
+   "bits_per_dir_uniform": 12,
+   "mse_uniform": 6.250188005573394e-08,
+   "mse_wf": 1.5292248789241565e-08,
+   "ratio": 0.2447,
+   "maxbits_wf": 76,
+   "nz_dirs": 640
+  }
+ },
+ {
+  "name": "CSA_il8",
+  "d": 640,
+  "n": 1536,
+  "B1024": {
+   "bits_per_dir_uniform": 1,
+   "mse_uniform": 0.42806907363307556,
+   "mse_wf": 0.15075746930599085,
+   "ratio": 0.3522,
+   "maxbits_wf": 77,
+   "nz_dirs": 473
+  },
+  "B2048": {
+   "bits_per_dir_uniform": 3,
+   "mse_uniform": 0.03224963522993708,
+   "mse_wf": 0.010221210848659543,
+   "ratio": 0.3169,
+   "maxbits_wf": 77,
+   "nz_dirs": 523
+  },
+  "B4096": {
+   "bits_per_dir_uniform": 6,
+   "mse_uniform": 0.00030539466091843924,
+   "mse_wf": 0.00011192766260058576,
+   "ratio": 0.3665,
+   "maxbits_wf": 77,
+   "nz_dirs": 640
+  },
+  "B8192": {
+   "bits_per_dir_uniform": 12,
+   "mse_uniform": 5.8468135173559894e-08,
+   "mse_wf": 1.4315477726011306e-08,
+   "ratio": 0.2448,
+   "maxbits_wf": 77,
+   "nz_dirs": 640
+  }
+ },
+ {
+  "name": "CSA_il14",
+  "d": 640,
+  "n": 1536,
+  "B1024": {
+   "bits_per_dir_uniform": 1,
+   "mse_uniform": 0.41897320963319945,
+   "mse_wf": 0.15061073374649994,
+   "ratio": 0.3595,
+   "maxbits_wf": 77,
+   "nz_dirs": 480
+  },
+  "B2048": {
+   "bits_per_dir_uniform": 3,
+   "mse_uniform": 0.03158741055683865,
+   "mse_wf": 0.010029387934754582,
+   "ratio": 0.3175,
+   "maxbits_wf": 77,
+   "nz_dirs": 518
+  },
+  "B4096": {
+   "bits_per_dir_uniform": 6,
+   "mse_uniform": 0.00029778563553187773,
+   "mse_wf": 0.0001094396318308644,
+   "ratio": 0.3675,
+   "maxbits_wf": 77,
+   "nz_dirs": 640
+  },
+  "B8192": {
+   "bits_per_dir_uniform": 12,
+   "mse_uniform": 5.75260392885324e-08,
+   "mse_wf": 1.3977131987727117e-08,
+   "ratio": 0.243,
+   "maxbits_wf": 77,
+   "nz_dirs": 640
+  }
+ },
+ {
+  "name": "HCA_il20",
+  "d": 640,
+  "n": 1536,
+  "B1024": {
+   "bits_per_dir_uniform": 1,
+   "mse_uniform": 0.46015900197154125,
+   "mse_wf": 0.20523980736486402,
+   "ratio": 0.446,
+   "maxbits_wf": 77,
+   "nz_dirs": 485
+  },
+  "B2048": {
+   "bits_per_dir_uniform": 3,
+   "mse_uniform": 0.040029174026078605,
+   "mse_wf": 0.013606362097772351,
+   "ratio": 0.3399,
+   "maxbits_wf": 77,
+   "nz_dirs": 518
+  },
+  "B4096": {
+   "bits_per_dir_uniform": 6,
+   "mse_uniform": 0.00035743986217054067,
+   "mse_wf": 0.00013959464381101298,
+   "ratio": 0.3905,
+   "maxbits_wf": 77,
+   "nz_dirs": 636
+  },
+  "B8192": {
+   "bits_per_dir_uniform": 12,
+   "mse_uniform": 6.413366116618758e-08,
+   "mse_wf": 1.7993533627458346e-08,
+   "ratio": 0.2806,
+   "maxbits_wf": 77,
+   "nz_dirs": 640
+  }
+ },
+ {
+  "name": "RAW_il2",
+  "d": 512,
+  "n": 1536,
+  "B1024": {
+   "bits_per_dir_uniform": 2,
+   "mse_uniform": 0.3874697791950882,
+   "mse_wf": 0.17374015825572472,
+   "ratio": 0.4484,
+   "maxbits_wf": 76,
+   "nz_dirs": 491
+  },
+  "B2048": {
+   "bits_per_dir_uniform": 4,
+   "mse_uniform": 0.01704792525032179,
+   "mse_wf": 0.010719344608569983,
+   "ratio": 0.6288,
+   "maxbits_wf": 76,
+   "nz_dirs": 512
+  },
+  "B4096": {
+   "bits_per_dir_uniform": 8,
+   "mse_uniform": 5.8517909601652655e-05,
+   "mse_wf": 3.472009348328174e-05,
+   "ratio": 0.5933,
+   "maxbits_wf": 76,
+   "nz_dirs": 512
+  },
+  "B8192": {
+   "bits_per_dir_uniform": 16,
+   "mse_uniform": 8.898082985775819e-10,
+   "mse_wf": 5.131163005385296e-10,
+   "ratio": 0.5767,
+   "maxbits_wf": 76,
+   "nz_dirs": 512
+  }
+ },
+ {
+  "name": "RAW_il8",
+  "d": 512,
+  "n": 1536,
+  "B1024": {
+   "bits_per_dir_uniform": 2,
+   "mse_uniform": 0.3855656617045465,
+   "mse_wf": 0.11521502712127103,
+   "ratio": 0.2988,
+   "maxbits_wf": 76,
+   "nz_dirs": 470
+  },
+  "B2048": {
+   "bits_per_dir_uniform": 4,
+   "mse_uniform": 0.016150321045449206,
+   "mse_wf": 0.007835046882476188,
+   "ratio": 0.4851,
+   "maxbits_wf": 76,
+   "nz_dirs": 512
+  },
+  "B4096": {
+   "bits_per_dir_uniform": 8,
+   "mse_uniform": 5.594800023671989e-05,
+   "mse_wf": 2.480378086660947e-05,
+   "ratio": 0.4433,
+   "maxbits_wf": 76,
+   "nz_dirs": 512
+  },
+  "B8192": {
+   "bits_per_dir_uniform": 16,
+   "mse_uniform": 8.459980667524913e-10,
+   "mse_wf": 3.6566223853514405e-10,
+   "ratio": 0.4322,
+   "maxbits_wf": 76,
+   "nz_dirs": 512
+  }
+ },
+ {
+  "name": "RAW_il14",
+  "d": 512,
+  "n": 1536,
+  "B1024": {
+   "bits_per_dir_uniform": 2,
+   "mse_uniform": 0.3861112964952495,
+   "mse_wf": 0.15475057056202118,
+   "ratio": 0.4008,
+   "maxbits_wf": 76,
+   "nz_dirs": 493
+  },
+  "B2048": {
+   "bits_per_dir_uniform": 4,
+   "mse_uniform": 0.01601026271174219,
+   "mse_wf": 0.00961347877314089,
+   "ratio": 0.6005,
+   "maxbits_wf": 76,
+   "nz_dirs": 512
+  },
+  "B4096": {
+   "bits_per_dir_uniform": 8,
+   "mse_uniform": 5.557972713353379e-05,
+   "mse_wf": 3.084331704818139e-05,
+   "ratio": 0.5549,
+   "maxbits_wf": 76,
+   "nz_dirs": 512
+  },
+  "B8192": {
+   "bits_per_dir_uniform": 16,
+   "mse_uniform": 8.39820226308121e-10,
+   "mse_wf": 4.542066150021874e-10,
+   "ratio": 0.5408,
+   "maxbits_wf": 76,
+   "nz_dirs": 512
+  }
+ },
+ {
+  "name": "RAW_il20",
+  "d": 512,
+  "n": 1536,
+  "B1024": {
+   "bits_per_dir_uniform": 2,
+   "mse_uniform": 0.42924108276646805,
+   "mse_wf": 0.2462283275974006,
+   "ratio": 0.5736,
+   "maxbits_wf": 77,
+   "nz_dirs": 503
+  },
+  "B2048": {
+   "bits_per_dir_uniform": 4,
+   "mse_uniform": 0.018757823926635032,
+   "mse_wf": 0.014646750045423441,
+   "ratio": 0.7808,
+   "maxbits_wf": 77,
+   "nz_dirs": 512
+  },
+  "B4096": {
+   "bits_per_dir_uniform": 8,
+   "mse_uniform": 6.505765514929859e-05,
+   "mse_wf": 4.774505649177921e-05,
+   "ratio": 0.7339,
+   "maxbits_wf": 77,
+   "nz_dirs": 512
+  },
+  "B8192": {
+   "bits_per_dir_uniform": 16,
+   "mse_uniform": 9.801907216518623e-10,
+   "mse_wf": 7.043379904260919e-10,
+   "ratio": 0.7186,
+   "maxbits_wf": 77,
+   "nz_dirs": 512
+  }
+ }
+]

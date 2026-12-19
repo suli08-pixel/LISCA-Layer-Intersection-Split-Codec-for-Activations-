@@ -1,0 +1,74 @@
+[
+ {
+  "name": "CSA_il2_KVpart_d512",
+  "d": 512,
+  "n": 1536,
+  "share_pct": 15.23,
+  "sig_energy_pct": 64.41,
+  "cond": 14652.6,
+  "lam_top0": 2.7384
+ },
+ {
+  "name": "CSA_il2_IDXK_d128",
+  "d": 128,
+  "n": 1536,
+  "share_pct": 25.0,
+  "sig_energy_pct": 62.5,
+  "cond": 265.2,
+  "lam_top0": 0.8021
+ },
+ {
+  "name": "CSA_il8_KVpart_d512",
+  "d": 512,
+  "n": 1536,
+  "share_pct": 15.23,
+  "sig_energy_pct": 66.95,
+  "cond": 6523.9,
+  "lam_top0": 6.1885
+ },
+ {
+  "name": "CSA_il8_IDXK_d128",
+  "d": 128,
+  "n": 1536,
+  "share_pct": 21.88,
+  "sig_energy_pct": 68.8,
+  "cond": 621.6,
+  "lam_top0": 1.5051
+ },
+ {
+  "name": "CSA_il14_KVpart_d512",
+  "d": 512,
+  "n": 1536,
+  "share_pct": 14.84,
+  "sig_energy_pct": 67.57,
+  "cond": 16280.6,
+  "lam_top0": 10.3714
+ },
+ {
+  "name": "CSA_il14_IDXK_d128",
+  "d": 128,
+  "n": 1536,
+  "share_pct": 21.88,
+  "sig_energy_pct": 74.67,
+  "cond": 784.2,
+  "lam_top0": 3.2805
+ },
+ {
+  "name": "HCA_il20_KVpart_d512",
+  "d": 512,
+  "n": 3072,
+  "share_pct": 17.77,
+  "sig_energy_pct": 59.11,
+  "cond": 41024106.5,
+  "lam_top0": 10.8333
+ },
+ {
+  "name": "HCA_il20_IDXK_d128",
+  "d": 128,
+  "n": 3072,
+  "share_pct": 26.56,
+  "sig_energy_pct": 67.73,
+  "cond": 254.1,
+  "lam_top0": 2.3489
+ }
+]

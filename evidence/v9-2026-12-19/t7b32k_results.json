@@ -1,0 +1,25 @@
+{
+ "rig": "hibrid-cpu64",
+ "model": "dsv2lite-bf16-full",
+ "attn": "sdpa",
+ "steps": 32,
+ "ladder": {
+  "L8192": {
+   "prefill_s": 442.9,
+   "ref_tok_s": 0.054065,
+   "kv_step_s": 15.4112,
+   "speedup_x": 28.74,
+   "peak_rss_gb": 32.6,
+   "next_tok": 15
+  },
+  "L32768": {
+   "prefill_s": 2297.5,
+   "ref_tok_s": 0.070114,
+   "kv_step_s": 62.6963,
+   "speedup_x": 36.64,
+   "peak_rss_gb": 41.8,
+   "next_tok": 3610
+  }
+ },
+ "note": "v8 corrected metric: speedup_x = prefill_s / kv_step_s (full-recompute new-token latency / warm-KV decode-step latency). The v7-published JSON printed speedup_x = ref_tok_s / kv_step_s (0.004/0.001, a mixed metric flagged by external review); raw timings are unchanged."
+}
