@@ -1,0 +1,152 @@
+[
+ {
+  "name": "CSA_il2",
+  "d": 640,
+  "n": 1536,
+  "share_pct": 16.25,
+  "energy_pct": 73.14,
+  "lam_top0": 3.454,
+  "lam_tail": 5.3e-06,
+  "cond": 651034.8
+ },
+ {
+  "name": "CSA_il8",
+  "d": 640,
+  "n": 1536,
+  "share_pct": 15.31,
+  "energy_pct": 74.11,
+  "lam_top0": 7.655,
+  "lam_tail": 1.86e-05,
+  "cond": 411047.0
+ },
+ {
+  "name": "CSA_il14",
+  "d": 640,
+  "n": 1536,
+  "share_pct": 14.84,
+  "energy_pct": 74.75,
+  "lam_top0": 13.575,
+  "lam_tail": 3.2e-05,
+  "cond": 423776.5
+ },
+ {
+  "name": "HCA_il20",
+  "d": 640,
+  "n": 3072,
+  "share_pct": 18.12,
+  "energy_pct": 67.6,
+  "lam_top0": 12.282,
+  "lam_tail": 2e-07,
+  "cond": 66591976.0
+ },
+ {
+  "name": "RAW_il0",
+  "d": 512,
+  "n": 3072,
+  "share_pct": 18.75,
+  "energy_pct": 87.64,
+  "lam_top0": 4.203,
+  "lam_tail": 0.0002286,
+  "cond": 18388.9
+ },
+ {
+  "name": "RAW_il1",
+  "d": 512,
+  "n": 3072,
+  "share_pct": 17.97,
+  "energy_pct": 82.48,
+  "lam_top0": 5.128,
+  "lam_tail": 0.0016903,
+  "cond": 3033.6
+ },
+ {
+  "name": "RAW_il2",
+  "d": 512,
+  "n": 3072,
+  "share_pct": 13.28,
+  "energy_pct": 68.46,
+  "lam_top0": 2.545,
+  "lam_tail": 0.0027938,
+  "cond": 911.0
+ },
+ {
+  "name": "RAW_il8",
+  "d": 512,
+  "n": 3072,
+  "share_pct": 16.99,
+  "energy_pct": 76.12,
+  "lam_top0": 3.152,
+  "lam_tail": 0.0024751,
+  "cond": 1273.7
+ },
+ {
+  "name": "RAW_il14",
+  "d": 512,
+  "n": 3072,
+  "share_pct": 17.19,
+  "energy_pct": 70.81,
+  "lam_top0": 5.068,
+  "lam_tail": 0.0060453,
+  "cond": 838.3
+ },
+ {
+  "name": "RAW_il20",
+  "d": 512,
+  "n": 3072,
+  "share_pct": 14.65,
+  "energy_pct": 57.43,
+  "lam_top0": 6.187,
+  "lam_tail": 0.011062,
+  "cond": 559.3
+ },
+ {
+  "name": "RAW_il24",
+  "d": 512,
+  "n": 3072,
+  "share_pct": 16.6,
+  "energy_pct": 61.83,
+  "lam_top0": 6.563,
+  "lam_tail": 0.0085888,
+  "cond": 764.2
+ },
+ {
+  "name": "RAW_il28",
+  "d": 512,
+  "n": 3072,
+  "share_pct": 16.8,
+  "energy_pct": 72.44,
+  "lam_top0": 11.0,
+  "lam_tail": 0.0081657,
+  "cond": 1347.1
+ },
+ {
+  "name": "RAW_il32",
+  "d": 512,
+  "n": 3072,
+  "share_pct": 16.6,
+  "energy_pct": 57.85,
+  "lam_top0": 4.675,
+  "lam_tail": 0.0062624,
+  "cond": 746.5
+ },
+ {
+  "name": "RAW_il36",
+  "d": 512,
+  "n": 3072,
+  "share_pct": 15.43,
+  "energy_pct": 61.3,
+  "lam_top0": 4.836,
+  "lam_tail": 0.005613,
+  "cond": 861.6
+ },
+ {
+  "name": "RAW_il39",
+  "d": 512,
+  "n": 3072,
+  "share_pct": 18.16,
+  "energy_pct": 67.06,
+  "lam_top0": 3.62,
+  "lam_tail": 0.00322,
+  "cond": 1124.4
+ }
+]
